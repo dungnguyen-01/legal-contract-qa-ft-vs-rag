@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"8     Intellectual Property Rights\\n      The release of the Material to the Licensee will not act as an assignment of any Intellectual Property Rights that the Owner possesses in the Material.\"]}",
+      "window_id": "RAG:QUESTION_c57c2532a845c0d7b7ea8645019431092a87d6f3e1c3b57f75ee62969f0f0d43:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 41,
+      "generation_time_seconds": 3.286331772000267,
+      "input_tokens": 5201,
+      "peak_gpu_memory_gib": 8.65233325958252,
+      "window_id": "RAG:QUESTION_c57c2532a845c0d7b7ea8645019431092a87d6f3e1c3b57f75ee62969f0f0d43:0000"
+    },
+    "specification": {
+      "context_sha256": "ccd7e0fb33dc088674584fc59ff437591d5d9afdb8850a8bd5f062cf4542a2f0",
+      "contract_id": "CONTRACT_a882b126b747c9f0fbdd79a2d197e132d6b06ca49335e3f02291557d324c10fd",
+      "expected_input_tokens": 5201,
+      "partition": "validation",
+      "prompt_sha256": "a18e023964b2c840109c88587b55c74737d904e782372fdadcd6f57086a148c0",
+      "question_id": "QUESTION_c57c2532a845c0d7b7ea8645019431092a87d6f3e1c3b57f75ee62969f0f0d43",
+      "window_id": "RAG:QUESTION_c57c2532a845c0d7b7ea8645019431092a87d6f3e1c3b57f75ee62969f0f0d43:0000"
+    }
+  },
+  "sha256": "3d28a0dfa2d0bdfb3d240e55a174157d51c84a0a47a6cc3f4919fdb0fdc60f41"
+}

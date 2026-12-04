@@ -1,0 +1,24 @@
+{
+  "artifacts": {
+    "final_retrieval_config.json": "5bdb62906a3618d4b199ed3fb59bd246d30e2cfe1ed146da6952fe691af52364",
+    "retrieval_question_metrics.csv": "d565e0d0f036e74ab8d544389e96258bc1755c94b606ad1bd0db35652f790990",
+    "top_k_selection.csv": "29bac7284c6c9d8f775822b412f1ae755b71c7f6f042144045b15ef8dd4bc404",
+    "training_retrieval_metrics.csv": "7b4c186161dae33d8d6970f8ab55ecaafcf18231de370aaedf5732886b90e213",
+    "validation_context_plan.json": "59685399d20351d40f9c118cc6672747ee4ece05fe19fc90158c051d9d18dec7",
+    "validation_context_summary.csv": "b646f173aedc69d2a435fabf2938ee297b6b10602620d4165c93ec26efcef4fe",
+    "validation_retrieval_metrics.csv": "3273b0022dc2b972b8ac64ccddb2ce0d0dbaa0d5acec50dfce5914b19f036e30"
+  },
+  "configuration_finalized": true,
+  "exact_formatted_prompt_validation_pending": true,
+  "final_configuration_sha256": "5bdb62906a3618d4b199ed3fb59bd246d30e2cfe1ed146da6952fe691af52364",
+  "final_top_k": 15,
+  "gold_answers_used_for_evaluation_only": true,
+  "official_test_accessed": false,
+  "training_answerable_questions": 40,
+  "training_questions": 60,
+  "validation_answerable_questions": 20,
+  "validation_contexts": 30,
+  "validation_questions": 30,
+  "validation_used_for_selection": false,
+  "version": "1.0.0"
+}

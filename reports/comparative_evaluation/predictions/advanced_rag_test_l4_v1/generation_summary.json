@@ -1,0 +1,106 @@
+{
+  "actual_input_tokens": 1238831,
+  "aggregate_generated_tokens_per_second": 14.927103627337281,
+  "answer_postprocessing_performed": false,
+  "attention_implementation": "sdpa",
+  "batch_size": 1,
+  "completed_predictions": 300,
+  "empty_response_count": 0,
+  "evaluation_performed": false,
+  "finish_reason_counts": {
+    "EOS": 287,
+    "TOKEN_LIMIT": 13
+  },
+  "generations": 300,
+  "generations_across_methods": {
+    "ADVANCED_RAG": 300,
+    "BASELINE": 544,
+    "FINE_TUNED": 544
+  },
+  "gold_annotations_loaded": false,
+  "gpu": "NVIDIA L4",
+  "maximum_generated_tokens": 512,
+  "maximum_generation_seconds": 29.26423593799882,
+  "maximum_input_tokens": 5901,
+  "maximum_peak_gpu_memory_gib": 8.74889612197876,
+  "mean_generated_tokens": 75.36,
+  "mean_generation_seconds": 5.048534657586672,
+  "mean_input_tokens": 4129.4366666666665,
+  "median_generation_seconds": 1.6350988410003993,
+  "method": "ADVANCED_RAG",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_precision": "float16",
+  "paired_generations_verified": 1088,
+  "paired_runtime_environments_observed": [
+    {
+      "environment": {
+        "accelerate": "1.15.0",
+        "cuda": "13.0",
+        "gpu": "NVIDIA L4",
+        "peft": "0.21.2",
+        "tokenizers": "0.23.3",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "generations": 544,
+      "method": "BASELINE"
+    },
+    {
+      "environment": {
+        "accelerate": "1.15.0",
+        "cuda": "13.0",
+        "gpu": "NVIDIA L4",
+        "peft": "0.21.2",
+        "tokenizers": "0.23.3",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "generations": 544,
+      "method": "FINE_TUNED"
+    }
+  ],
+  "partition": "test",
+  "planned_input_tokens": 1238831,
+  "questions": 300,
+  "remaining_questions": 0,
+  "reported_model_revisions": [
+    null
+  ],
+  "requested_model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "runtime_environments": [
+    {
+      "environment": {
+        "attention_implementation": "sdpa",
+        "cuda": "13.0",
+        "gpu": "NVIDIA L4",
+        "model_precision": "float16",
+        "tokenizers": "0.23.3",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.22.1"
+      },
+      "predictions": 300
+    }
+  ],
+  "runtime_error_count": 0,
+  "test_driven_optimization": false,
+  "token_limit_count": 13,
+  "token_limit_question_ids": [
+    "QUESTION_0b20e8f14df91b3d9827a8dd34329ca612232e874f820c105a0d66ee8b09ecad",
+    "QUESTION_154a5ac795173c8ce7d57b63234fb637965eaed40a3b096893ecf964702228a6",
+    "QUESTION_2092842a915b7817c732f4d80068950d6b6f824b15e91469e06ac729cdd41fd9",
+    "QUESTION_3ddabf143cafd3b15546a0dfe29f002f5b0df32cd7e0afe6e4f6892c62a88bfb",
+    "QUESTION_4582f148fc5c1e72e6bd832bc40f03adcc835d3ccd5ba509ca1a3c1d18827717",
+    "QUESTION_767622d1378d83abc343c7aae2d58dabb4d91fdc905a9ee84ebf6b87a887b1e3",
+    "QUESTION_79494d98f416a8adeb5a8dcdfd112d0beb98d8864d0cfa42e99caeaa02590322",
+    "QUESTION_7e8e3b4074f681a56f125b42016c88406941b4798151cd556a4a0176c76e9b96",
+    "QUESTION_87e79632469f6c69cec22f455b2af9ba2d90e21df93102a46af96dd690abb796",
+    "QUESTION_c1372d36a6c0551549f9606259c1361e53087a753404c7272cbbd60ad8d7d9aa",
+    "QUESTION_ce8364d3ea093e20eef7f5998d391fe6a752c06348635069a2ccebc5ee0761db",
+    "QUESTION_d41061ea640fd182e3bb5b0cdf29e8d25298206978c95ef3e966124a94588f9e",
+    "QUESTION_e23b49ee74132ea0eb606ca40d6461102fc5f10d2428068f1623b099bf6592d6"
+  ],
+  "token_limit_rate": 0.043333333333333335,
+  "total_generated_tokens": 22608,
+  "total_generation_seconds": 1514.5603972760018,
+  "version": "1.0.0"
+}

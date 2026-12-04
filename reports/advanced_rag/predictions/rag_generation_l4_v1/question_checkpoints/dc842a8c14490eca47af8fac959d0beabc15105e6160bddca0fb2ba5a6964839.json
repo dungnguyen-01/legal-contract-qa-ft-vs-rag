@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"11.9 Governing Law. This Agreement, and all claims arising under or in connection therewith, shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof.\"]}",
+      "window_id": "RAG:QUESTION_b5f91a5edc7f569ad7f27dabf1d94867444254afac86a457acb8f8b0b5ad6127:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 56,
+      "generation_time_seconds": 3.9894415220001065,
+      "input_tokens": 5100,
+      "peak_gpu_memory_gib": 8.631011009216309,
+      "window_id": "RAG:QUESTION_b5f91a5edc7f569ad7f27dabf1d94867444254afac86a457acb8f8b0b5ad6127:0000"
+    },
+    "specification": {
+      "context_sha256": "2d0bbc619846c0b73996a88af427b257886aea903ff5111e7126b64658a08454",
+      "contract_id": "CONTRACT_3301e94eda679d32b0a586b4b8d4ab8fb4e26b83dbc102caeee0199da87da802",
+      "expected_input_tokens": 5100,
+      "partition": "validation",
+      "prompt_sha256": "75c9277f5dda8da0ac1401b6bed0169a682bb5d5e3f84d0829e87ea362853839",
+      "question_id": "QUESTION_b5f91a5edc7f569ad7f27dabf1d94867444254afac86a457acb8f8b0b5ad6127",
+      "window_id": "RAG:QUESTION_b5f91a5edc7f569ad7f27dabf1d94867444254afac86a457acb8f8b0b5ad6127:0000"
+    }
+  },
+  "sha256": "70a278141c245b7b46647ef765a0ed05c17c62f28ee90e9cb048a4e287f32f37"
+}

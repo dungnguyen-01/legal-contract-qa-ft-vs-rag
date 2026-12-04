@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "51a7cd4238d591b3854d96df62de1e6d99c3aea8fa26bf6df430cfba16fc2015",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"CAPSUGEL shall pay to CARDAX a royalty equal to [***] of the Adjusted Net Sales (\"Royalty Payment\") within [***] after the end of [***].\", \"CAPSUGEL will endeavor to contract with Marketer to receive profit sharing payments in U.S. dollars and CAPSUGEL will in turn pay CARDAX its share in U.S. dollars. Should Marketer require that local currency based payments be made to CAPSUGEL then CAPSUGEL will pay CARDAX its share in such local currency unless otherwise agreed. For instances in which Marketer sells the product in a local currency other than U.S. dollars but agrees to pay CAPSUGEL in U.S. dollars, the conversion of local currency to USD will be a mutually agreeable methodology with such Marketer (e.g., using the Marketer's standard accounting methodology such as its average daily rate for its accounting month).\"]}",
+      "window_id": "RAG:QUESTION_db2f50eb2f5bb48a8218415902d111ee4ad47f4e54c99fe17fc1ace944e08061:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 195,
+      "generation_time_seconds": 16.097361539000076,
+      "input_tokens": 5303,
+      "peak_gpu_memory_gib": 8.673600196838379,
+      "window_id": "RAG:QUESTION_db2f50eb2f5bb48a8218415902d111ee4ad47f4e54c99fe17fc1ace944e08061:0000"
+    },
+    "specification": {
+      "context_sha256": "a13a436de6f2cf2514f7b4fd82da01ad0f12ac3de5e372a5fcb1d04a884d509c",
+      "contract_id": "CONTRACT_fadc3c32a70d9d22999c3358d236b654dd60a147fba18704b9666ef7c9e9ee3e",
+      "expected_input_tokens": 5303,
+      "partition": "validation",
+      "prompt_sha256": "7bbf60c95236362efd9da50e95b31e949bf2b6f34987b172232ee9e5c603bec1",
+      "question_id": "QUESTION_db2f50eb2f5bb48a8218415902d111ee4ad47f4e54c99fe17fc1ace944e08061",
+      "window_id": "RAG:QUESTION_db2f50eb2f5bb48a8218415902d111ee4ad47f4e54c99fe17fc1ace944e08061:0000"
+    }
+  },
+  "sha256": "40eebc7c3a1b3faafec24256c03001c7f22b28301061a07959ab729ed33efbb6"
+}

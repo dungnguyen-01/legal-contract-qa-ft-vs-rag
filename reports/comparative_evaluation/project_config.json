@@ -1,0 +1,122 @@
+{
+  "attention_implementation": "sdpa",
+  "automatic_retry": false,
+  "batch_size": 1,
+  "context_budget": {
+    "maximum_formatted_input_tokens": 7648,
+    "maximum_generated_tokens": 512,
+    "nominal_context_tokens": 8192,
+    "operational_context_tokens": 8160,
+    "window_overlap": 512
+  },
+  "development_datasets": {
+    "train_contracts": {
+      "path": "data/splits/train/contracts.parquet",
+      "rows": 320,
+      "sha256": "be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0"
+    },
+    "train_questions": {
+      "path": "data/splits/train/questions.parquet",
+      "rows": 13120,
+      "sha256": "02c6b51f18ea6605e5e8a408f2c27c1ca202bfcd9cc044c7d57e23d07e15a000"
+    },
+    "validation_contracts": {
+      "path": "data/splits/validation/contracts.parquet",
+      "rows": 80,
+      "sha256": "884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1"
+    },
+    "validation_questions": {
+      "path": "data/splits/validation/questions.parquet",
+      "rows": 3280,
+      "sha256": "fe7e18492eba79bd31baa5331a7c6d86942f7be4c9ae384c9f097acf5e0409cd"
+    }
+  },
+  "directories": {
+    "analysis": "reports/comparative_evaluation/analysis",
+    "checkpoints": "reports/comparative_evaluation/checkpoints",
+    "context_plans": "data/comparative_evaluation/context_plans",
+    "evaluation": "reports/comparative_evaluation/evaluation",
+    "figures": "reports/comparative_evaluation/figures",
+    "predictions": "reports/comparative_evaluation/predictions",
+    "prepared_test": "data/comparative_evaluation/prepared_test",
+    "rag_chunks": "data/comparative_evaluation/rag_chunks",
+    "rag_embeddings": "data/comparative_evaluation/rag_embeddings",
+    "rag_indexes": "data/comparative_evaluation/rag_indexes",
+    "retrieval": "reports/comparative_evaluation/retrieval",
+    "test_sample": "data/comparative_evaluation/test_sample"
+  },
+  "evaluation_scope": "FORMAL_HELD_OUT_TEST",
+  "final_adapter": "models/instruction_fine_tuning/final_adapter/main_v1",
+  "generation_parameters": {
+    "do_sample": false,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "max_new_tokens": 512,
+    "min_new_tokens": 0,
+    "no_repeat_ngram_size": 0,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "pad_token_id": 151643,
+    "repetition_penalty": 1.0,
+    "return_dict_in_generate": false,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "use_cache": true
+  },
+  "methods": [
+    "BASELINE",
+    "FINE_TUNED",
+    "ADVANCED_RAG"
+  ],
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_precision": "float16",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "notebook": "09_comparative_evaluation.ipynb",
+  "persistent_checkpointing": true,
+  "preliminary_evaluation_questions": 30,
+  "primary_metric": "macro_question_token_f1",
+  "proposed_test_questions": 300,
+  "quantization": null,
+  "random_seed": 42,
+  "required_gpu": "NVIDIA L4",
+  "retrieval": {
+    "architecture": [
+      "BM25",
+      "DENSE",
+      "RRF",
+      "RERANKING"
+    ],
+    "configuration_path": "reports/advanced_rag/retrieval/retrieval_evaluation_v1/final_retrieval_config.json",
+    "configuration_sha256": "5bdb62906a3618d4b199ed3fb59bd246d30e2cfe1ed146da6952fe691af52364",
+    "final_top_k": 15,
+    "scope": "ASSOCIATED_CONTRACT_ONLY"
+  },
+  "shared_framework": "src/cuad_common_v1",
+  "shared_framework_hashes": {
+    "__init__.py": "428b347b024c298d0f2cc31e67bed1e86a2856287d33ad6b1e3c830bc7ed9591",
+    "evaluation.py": "c4b2625966d4b0c7f8b1e2233b637e165d410ea1f6474e572ebe3701f8322f70",
+    "prediction_processing.py": "cbf79d3bc82280524a0246ea39f883cae956fb8bb61975d26ed8698fcf890ac6"
+  },
+  "source_handovers": {
+    "advanced_rag": {
+      "path": "reports/advanced_rag/advanced_rag_handover_l4.json",
+      "sha256": "62e619c105e197f02457dee142d87a69c89511fe082dbf164187796e00aac356"
+    },
+    "baseline": {
+      "path": "reports/baseline/baseline_handover.json",
+      "sha256": "856bca4fd3d93819d887acfdafe1d2c2bd33fc53c2eee28534e63346a4e6ba33"
+    },
+    "fine_tuned": {
+      "path": "reports/instruction_fine_tuning/fine_tuning_handover.json",
+      "sha256": "f86662276a583b539ff68f1887cf9cca3a3cae78f0e956cb41131874c9acd239"
+    }
+  },
+  "test_driven_optimization": false,
+  "test_sampling_status": "PENDING",
+  "version": "1.0.0"
+}

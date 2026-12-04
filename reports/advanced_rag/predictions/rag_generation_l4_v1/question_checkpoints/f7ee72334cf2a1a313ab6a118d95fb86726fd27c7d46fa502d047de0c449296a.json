@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"This Sponsorship Agreement (\"Agreement\") is made and entered into on February 17, 1999 (\"Effective Date\"), by and between Tickets.com, Inc., a Delaware corporation, located at 4061 Glencoe Ave., Marina del Rey, CA 90292 (\"Tickets\") and MP3.com, Inc., having an address at P.O. Box 910091, San Diego, CA 92191-0091 (\"MP3.com\").\"]}",
+      "window_id": "RAG:QUESTION_9ae9a807de68a57e851746d26324a3687cfaa30a581df85b8f3eaef14bceff08:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 115,
+      "generation_time_seconds": 6.137981201000002,
+      "input_tokens": 1839,
+      "peak_gpu_memory_gib": 7.94272518157959,
+      "window_id": "RAG:QUESTION_9ae9a807de68a57e851746d26324a3687cfaa30a581df85b8f3eaef14bceff08:0000"
+    },
+    "specification": {
+      "context_sha256": "4928e56782c0c6c8d589f9ceb019dc418e38b7b324be28f49a20a81b03d1eaa7",
+      "contract_id": "CONTRACT_4928e56782c0c6c8d589f9ceb019dc418e38b7b324be28f49a20a81b03d1eaa7",
+      "expected_input_tokens": 1839,
+      "partition": "validation",
+      "prompt_sha256": "8a2b16923dbbef25e1e5ab911bf384bb4a3213b7443bb12814ae9b3aacc32cba",
+      "question_id": "QUESTION_9ae9a807de68a57e851746d26324a3687cfaa30a581df85b8f3eaef14bceff08",
+      "window_id": "RAG:QUESTION_9ae9a807de68a57e851746d26324a3687cfaa30a581df85b8f3eaef14bceff08:0000"
+    }
+  },
+  "sha256": "baf20d264b33f5cfb8d91ae60f3092e79e3129b34dd9654b282659063d4f7fd9"
+}

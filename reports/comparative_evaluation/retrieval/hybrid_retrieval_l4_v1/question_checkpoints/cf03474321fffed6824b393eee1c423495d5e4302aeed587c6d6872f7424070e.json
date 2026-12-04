@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "category": "Irrevocable Or Perpetual License",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+    "maximum_reranker_input_tokens": 478,
+    "partition": "test",
+    "question_id": "QUESTION_21688dfae811831b5c6560daff46a86007373db4e1f22c78d69bab1a91465bc6",
+    "question_sha256": "c8bfe35e81c1d0b095aa8de8f1b07903ada52f332a8aaa5d6f5d362a5bb64676",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 3.7459972501476333
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 2.3929385707990045
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 0.36910280585289
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 0.36780133843421936
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": -6.80078125
+        },
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": -6.828125
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    "reranking_seconds": 0.02324248699915188,
+    "retrieval_seconds": 0.01777196399962122,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "046df382fc3c7e36af9c1f403b3963ec6c82860ca7f55b77e17e7016a37a4ff5"
+}

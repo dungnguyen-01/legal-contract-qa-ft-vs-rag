@@ -1,0 +1,15 @@
+{
+  "python_version": "3.13.16",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu_name": "NVIDIA L4",
+  "packages": {
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "1.33.0",
+    "safetensors": "0.8.0"
+  }
+}

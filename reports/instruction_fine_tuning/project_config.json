@@ -1,0 +1,110 @@
+{
+  "version": "1.0.0",
+  "notebook": "07_instruction_fine_tuning.ipynb",
+  "method": "INSTRUCTION_FINE_TUNING",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "random_seed": 42,
+  "baseline_handover_sha256": "856bca4fd3d93819d887acfdafe1d2c2bd33fc53c2eee28534e63346a4e6ba33",
+  "baseline_configuration": {
+    "aggregation_strategy": "EXACT_ANSWER_DEDUPLICATION",
+    "attention_implementation": "sdpa",
+    "automatic_output_repair_enabled": false,
+    "automatic_retry_enabled": false,
+    "batch_size": 1,
+    "configuration_selection_basis": "COMPUTATIONAL_FEASIBILITY_AND_DIAGNOSTIC_PILOT",
+    "configuration_status": "FINALIZED_FOR_VALIDATION",
+    "configuration_version": "1.0.0",
+    "context_strategy": "FULL_CONTEXT_OR_SLIDING_WINDOW",
+    "experiment": "cuad_zero_shot_baseline",
+    "generation_parameters": {
+      "do_sample": false,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "max_new_tokens": 512,
+      "min_new_tokens": 0,
+      "no_repeat_ngram_size": 0,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "use_cache": true
+    },
+    "generation_strategy": "GREEDY",
+    "gpu_name": "Tesla T4",
+    "grounding_strategy": "EXACT_SUBSTRING",
+    "hyperparameter_optimality_claimed": false,
+    "maximum_formatted_input_tokens": 7648,
+    "maximum_generated_tokens": 512,
+    "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_precision": "float16",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "model_weight_updates_enabled": false,
+    "nominal_context_budget": 8192,
+    "official_test_access_enabled": false,
+    "operational_context_budget": 8160,
+    "output_format": "STRICT_JSON",
+    "persistent_checkpointing_enabled": true,
+    "pilot_representative_benchmark": false,
+    "primary_metric": "macro_question_token_f1",
+    "prompting_strategy": "ZERO_SHOT",
+    "quantization": null,
+    "random_seed": 42,
+    "retrieval_enabled": false,
+    "silent_truncation_enabled": false,
+    "validation_partition": "validation",
+    "window_overlap_tokens": 512
+  },
+  "common_evaluation_protocol_sha256": "18dd479f2cfbc8fc142c1636a5bdc667fb771788d83a7b3d4399c5b601f75e52",
+  "prompt_protocol_path": "reports/baseline/checkpoints/prompt_strategy/20261126T182156Z_a01dde1c/prompt_protocol_c49f26c4ae78ced3.json",
+  "context_plan": {
+    "path": "reports/baseline/checkpoints/prompt_strategy/20261126T182156Z_a01dde1c/context_segmentation_v1/baseline_context_window_plan.csv",
+    "sha256": "900a6c6c5ca26941619aa73a47ee44fda9fe4ffa17324a4423e94b6d47005221"
+  },
+  "datasets": {
+    "train_contracts": {
+      "path": "data/splits/train/contracts.parquet",
+      "rows": 320,
+      "size_bytes": 7669050,
+      "sha256": "be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0"
+    },
+    "train_questions": {
+      "path": "data/splits/train/questions.parquet",
+      "rows": 13120,
+      "size_bytes": 2561739,
+      "sha256": "02c6b51f18ea6605e5e8a408f2c27c1ca202bfcd9cc044c7d57e23d07e15a000"
+    },
+    "validation_contracts": {
+      "path": "data/splits/validation/contracts.parquet",
+      "rows": 80,
+      "size_bytes": 1777423,
+      "sha256": "884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1"
+    },
+    "validation_questions": {
+      "path": "data/splits/validation/questions.parquet",
+      "rows": 3280,
+      "size_bytes": 658038,
+      "sha256": "fe7e18492eba79bd31baa5331a7c6d86942f7be4c9ae384c9f097acf5e0409cd"
+    }
+  },
+  "directories": {
+    "prepared_data": "data/instruction_fine_tuning/prepared",
+    "tokenized_data": "data/instruction_fine_tuning/tokenized",
+    "reports": "reports/instruction_fine_tuning",
+    "pilot_checkpoints": "models/instruction_fine_tuning/pilot_checkpoints",
+    "training_checkpoints": "models/instruction_fine_tuning/training_checkpoints",
+    "final_adapter": "models/instruction_fine_tuning/final_adapter"
+  },
+  "official_test_access_enabled": false
+}

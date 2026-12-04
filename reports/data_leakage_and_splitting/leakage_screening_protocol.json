@@ -1,0 +1,192 @@
+{
+    "configuration_sha256": "60553387ffaea3337b140b036fd27847522753ef2608418763ade8167d6da100",
+    "configuration": {
+        "configuration_version": 1,
+        "notebook": "05_data_leakage_and_splitting.ipynb",
+        "dataset": "CUAD-QA",
+        "expected_source_statistics": {
+            "original_train_qa_records": 22450,
+            "original_test_qa_records": 4182,
+            "retained_train_qa_records": 22404,
+            "processed_contracts": 407,
+            "processed_questions": 16687,
+            "document_families": 393,
+            "multi_contract_families": 13,
+            "legal_clause_categories": 41,
+            "questions_per_contract": 41,
+            "answerable_questions": 5449,
+            "unanswerable_questions": 11238,
+            "single_span_questions": 3328,
+            "multiple_span_questions": 2121,
+            "annotated_answer_spans": 11166,
+            "contract_schema_columns": 9,
+            "question_schema_columns": 15
+        },
+        "splitting": {
+            "method": "GroupShuffleSplit",
+            "group_column": "document_family_id",
+            "train_ratio": 0.8,
+            "validation_ratio": 0.2,
+            "random_seed": 42,
+            "n_splits": 1,
+            "shuffle": true,
+            "sampling_unit": "document_family",
+            "preserve_official_test": true,
+            "allow_question_level_splitting": false,
+            "oversampling": false,
+            "undersampling": false
+        },
+        "similarity_screening": {
+            "hash_algorithm": "sha256",
+            "text_encoding": "utf-8",
+            "cosine_similarity_threshold": 0.7,
+            "high_similarity_reference": 0.85,
+            "word_shingle_size": 5,
+            "shingle_tokenization_pattern": "\\w+",
+            "shingle_lowercase": true,
+            "shingle_metrics": [
+                "Jaccard Similarity",
+                "Directional Containment"
+            ],
+            "shingle_representation": "UNIQUE_TOKEN_TUPLE_SET",
+            "empty_shingle_policy": "EMPTY_SET_IF_INSUFFICIENT_TOKENS",
+            "zero_denominator_similarity_policy": "RETURN_ZERO",
+            "containment_threshold": 0.8,
+            "minimum_shared_shingles": 50,
+            "containment_screening_scope": "ALL_RELEVANT_DOCUMENT_PAIRS",
+            "document_pair_scopes": [
+                "TRAIN_TRAIN",
+                "TRAIN_TEST",
+                "TEST_TEST"
+            ],
+            "screening_rule": "EXACT_MATCH_OR_COSINE_OR_CONTAINMENT",
+            "containment_direction": "MAX_BIDIRECTIONAL_CONTAINMENT",
+            "jaccard_role": "DIAGNOSTIC_METRIC",
+            "tfidf_fit_scope": "PROCESSED_TRAINING_POOL_ONLY",
+            "tfidf_usage": "LEAKAGE_SCREENING_ONLY",
+            "tfidf_parameters": {
+                "lowercase": true,
+                "ngram_range": [
+                    1,
+                    2
+                ],
+                "min_df": 2,
+                "sublinear_tf": true,
+                "norm": "l2"
+            },
+            "inherited_configuration_reviewed": true
+        },
+        "leakage_resolution": {
+            "exact_cross_partition_duplicates": "EXCLUDE_AFFECTED_TRAINING_FAMILY",
+            "near_duplicate_screening_candidates": "CONSERVATIVE_GROUPING_CONSTRAINT",
+            "containment_screening_candidates": "CONSERVATIVE_GROUPING_CONSTRAINT",
+            "related_training_documents": "GROUP_TOGETHER_FOR_SPLIT",
+            "training_families_linked_to_test": "EXCLUDE_ENTIRE_TRAINING_FAMILY",
+            "family_construction": "CONNECTED_COMPONENTS",
+            "preserve_existing_family_relationships": true,
+            "allow_additional_family_relationships": true,
+            "repeated_question_templates": "ALLOW",
+            "official_test_membership": "PRESERVE",
+            "original_source_data": "PRESERVE",
+            "candidate_interpretation": "POTENTIAL_LEAKAGE_RISK",
+            "require_exclusion_audit": true
+        },
+        "test_isolation": {
+            "test_partition_role": "HELD_OUT_FINAL_EVALUATION",
+            "screening_allowed_test_columns": [
+                "title",
+                "context"
+            ],
+            "screening_forbidden_test_columns": [
+                "question",
+                "answers"
+            ],
+            "allow_test_document_similarity_analysis": true,
+            "allow_test_annotations_for_screening": false,
+            "allow_test_annotations_for_training_selection": false,
+            "allow_test_results_for_model_selection": false,
+            "allow_test_results_for_prompt_optimization": false,
+            "allow_test_results_for_hyperparameter_tuning": false,
+            "allow_test_results_for_retrieval_optimization": false,
+            "allow_test_data_balancing": false,
+            "allow_test_contract_text_at_inference": true,
+            "allow_test_ground_truth_in_model_input": false,
+            "allow_test_ground_truth_in_retrieval": false
+        },
+        "inherited_dqa_configuration": {
+            "assessment_stage": "Data Quality Assessment",
+            "dataset_partition": "train",
+            "dataset_modified": false,
+            "deduplication_applied": false,
+            "deduplication_dry_run_completed": true,
+            "document_similarity": {
+                "method": "TF-IDF cosine similarity",
+                "similarity_threshold": 0.85,
+                "extended_review_threshold": 0.7,
+                "vectorizer": {
+                    "lowercase": true,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "min_df": 2,
+                    "sublinear_tf": true,
+                    "norm": "l2"
+                }
+            },
+            "shingle_similarity": {
+                "shingle_size": 5,
+                "tokenization_pattern": "\\w+",
+                "lowercase": true,
+                "metrics": [
+                    "Jaccard Similarity",
+                    "Directional Containment"
+                ]
+            },
+            "document_statistics": {
+                "original_document_entries": 408,
+                "unique_context_hashes": 407,
+                "compared_document_pairs": 83028,
+                "near_duplicate_candidates": 5,
+                "extended_review_candidates": 15,
+                "document_families": 393,
+                "multi_content_families": 13
+            },
+            "preprocessing_policies": {
+                "exact_duplicate_contracts": "RETAIN_CANONICAL_DOCUMENT",
+                "near_duplicate_contracts": "GROUP_TOGETHER_FOR_SPLIT",
+                "overlapping_answer_spans": "PRESERVE_SOURCE_SPANS",
+                "text_and_unicode": "PRESERVE_ORIGINAL_TEXT"
+            },
+            "text_quality_patterns": {
+                "REPLACEMENT_CHARACTER": "\\ufffd",
+                "NULL_CHARACTER": "\\x00",
+                "UNEXPECTED_CONTROL_CHARACTER": "[\\x01-\\x08\\x0b\\x0c\\x0e-\\x1f\\x7f-\\x9f]",
+                "ZERO_WIDTH_CHARACTER": "[\\u200b\\u200c\\u200d\\u2060\\ufeff]",
+                "EXCESSIVE_WHITESPACE": " {5,}",
+                "EXCESSIVE_LINE_BREAKS": "(?:\\r?\\n){5,}"
+            },
+            "validation": {
+                "total_checks": 9,
+                "passed_checks": 9,
+                "lost_unique_answer_evidence": 0,
+                "new_unique_answer_evidence": 0
+            },
+            "software_versions": {
+                "python": "3.10.12",
+                "pandas": "2.3.3",
+                "numpy": "2.2.6",
+                "datasets": "5.2.0",
+                "scikit_learn": "1.7.2"
+            },
+            "assessment_limitations": [
+                "Assessment is restricted to the training partition.",
+                "Annotation validity does not establish complete semantic correctness.",
+                "Document families are conservative leakage-control groups rather than confirmed legal relationships.",
+                "Cross-partition leakage has not yet been assessed.",
+                "Deduplication results are simulated, not applied."
+            ]
+        },
+        "dqa_configuration_sha256": "a77a03c56031c31da8883d63356df12cd0feae6a49e735452ce34160aaf84d71"
+    }
+}

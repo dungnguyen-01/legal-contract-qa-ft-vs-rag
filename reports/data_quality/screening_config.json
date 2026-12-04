@@ -1,0 +1,74 @@
+{
+    "assessment_stage": "Data Quality Assessment",
+    "dataset_partition": "train",
+    "dataset_modified": false,
+    "deduplication_applied": false,
+    "deduplication_dry_run_completed": true,
+    "document_similarity": {
+        "method": "TF-IDF cosine similarity",
+        "similarity_threshold": 0.85,
+        "extended_review_threshold": 0.7,
+        "vectorizer": {
+            "lowercase": true,
+            "ngram_range": [
+                1,
+                2
+            ],
+            "min_df": 2,
+            "sublinear_tf": true,
+            "norm": "l2"
+        }
+    },
+    "shingle_similarity": {
+        "shingle_size": 5,
+        "tokenization_pattern": "\\w+",
+        "lowercase": true,
+        "metrics": [
+            "Jaccard Similarity",
+            "Directional Containment"
+        ]
+    },
+    "document_statistics": {
+        "original_document_entries": 408,
+        "unique_context_hashes": 407,
+        "compared_document_pairs": 83028,
+        "near_duplicate_candidates": 5,
+        "extended_review_candidates": 15,
+        "document_families": 393,
+        "multi_content_families": 13
+    },
+    "preprocessing_policies": {
+        "exact_duplicate_contracts": "RETAIN_CANONICAL_DOCUMENT",
+        "near_duplicate_contracts": "GROUP_TOGETHER_FOR_SPLIT",
+        "overlapping_answer_spans": "PRESERVE_SOURCE_SPANS",
+        "text_and_unicode": "PRESERVE_ORIGINAL_TEXT"
+    },
+    "text_quality_patterns": {
+        "REPLACEMENT_CHARACTER": "\\ufffd",
+        "NULL_CHARACTER": "\\x00",
+        "UNEXPECTED_CONTROL_CHARACTER": "[\\x01-\\x08\\x0b\\x0c\\x0e-\\x1f\\x7f-\\x9f]",
+        "ZERO_WIDTH_CHARACTER": "[\\u200b\\u200c\\u200d\\u2060\\ufeff]",
+        "EXCESSIVE_WHITESPACE": " {5,}",
+        "EXCESSIVE_LINE_BREAKS": "(?:\\r?\\n){5,}"
+    },
+    "validation": {
+        "total_checks": 9,
+        "passed_checks": 9,
+        "lost_unique_answer_evidence": 0,
+        "new_unique_answer_evidence": 0
+    },
+    "software_versions": {
+        "python": "3.10.12",
+        "pandas": "2.3.3",
+        "numpy": "2.2.6",
+        "datasets": "5.2.0",
+        "scikit_learn": "1.7.2"
+    },
+    "assessment_limitations": [
+        "Assessment is restricted to the training partition.",
+        "Annotation validity does not establish complete semantic correctness.",
+        "Document families are conservative leakage-control groups rather than confirmed legal relationships.",
+        "Cross-partition leakage has not yet been assessed.",
+        "Deduplication results are simulated, not applied."
+    ]
+}

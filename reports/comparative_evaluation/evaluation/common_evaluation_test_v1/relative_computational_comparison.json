@@ -1,0 +1,32 @@
+[
+  {
+    "generation_count_reduction_pct": 0.0,
+    "input_token_reduction_pct": 0.0,
+    "llm_generation_time_reduction_pct": 0.0,
+    "measured_pipeline_speedup": 1.0,
+    "measured_pipeline_time_reduction_pct": 0.0,
+    "method": "BASELINE",
+    "output_token_reduction_pct": 0.0,
+    "peak_generation_memory_reduction_pct": 0.0
+  },
+  {
+    "generation_count_reduction_pct": 0.0,
+    "input_token_reduction_pct": 0.0,
+    "llm_generation_time_reduction_pct": -22.810226695504234,
+    "measured_pipeline_speedup": 0.814264436201556,
+    "measured_pipeline_time_reduction_pct": -22.810226695504234,
+    "method": "FINE_TUNED",
+    "output_token_reduction_pct": 40.94984250060577,
+    "peak_generation_memory_reduction_pct": -5.265400393608011
+  },
+  {
+    "generation_count_reduction_pct": 44.85294117647059,
+    "input_token_reduction_pct": 59.4787517360441,
+    "llm_generation_time_reduction_pct": 42.8288400042251,
+    "measured_pipeline_speedup": 1.694013319959446,
+    "measured_pipeline_time_reduction_pct": 40.9685869516103,
+    "method": "ADVANCED_RAG",
+    "output_token_reduction_pct": 31.524109522655685,
+    "peak_generation_memory_reduction_pct": 5.265147392341762
+  }
+]

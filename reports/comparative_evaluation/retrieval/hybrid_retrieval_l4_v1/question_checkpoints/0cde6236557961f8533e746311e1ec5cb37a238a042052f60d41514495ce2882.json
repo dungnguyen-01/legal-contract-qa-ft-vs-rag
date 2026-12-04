@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "category": "Change Of Control",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+    "maximum_reranker_input_tokens": 485,
+    "partition": "test",
+    "question_id": "QUESTION_4c18a2f33a7753f4bf462c64e99c967926d960bc55959f438c71059ecdc6a449",
+    "question_sha256": "bb531f04dc6c0c777619f0d4c88bd76b766004e47c2d83bd1664022f329ba78c",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 1540,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 1,
+          "score": 4.622906575514573
+        },
+        {
+          "char_end": 1707,
+          "char_start": 1176,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 2,
+          "score": 2.148220907633086
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 1540,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 1,
+          "score": 0.4110979735851288
+        },
+        {
+          "char_end": 1707,
+          "char_start": 1176,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 2,
+          "score": 0.38220667839050293
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 1540,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 1,
+          "score": -6.51171875
+        },
+        {
+          "char_end": 1707,
+          "char_start": 1176,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 2,
+          "score": -6.6171875
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 1540,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "char_end": 1707,
+          "char_start": 1176,
+          "chunk_id": "test:CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_9a5b359346f414dff69f8436603e30a6e9e3bb3671f8370dffaff3e6990b5256",
+          "rank": 2,
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    "reranking_seconds": 0.023835271998905228,
+    "retrieval_seconds": 0.018093384000167134,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "caba7dd223071544f13638dd71baeae54319a0ba1dda1b4a00dd1b96a3c91a47"
+}

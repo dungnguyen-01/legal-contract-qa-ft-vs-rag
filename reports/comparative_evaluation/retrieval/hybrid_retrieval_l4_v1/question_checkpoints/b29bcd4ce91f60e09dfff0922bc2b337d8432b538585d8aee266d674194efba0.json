@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "category": "Uncapped Liability",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+    "maximum_reranker_input_tokens": 509,
+    "partition": "test",
+    "question_id": "QUESTION_16bd17402583319f53480a36c14f85b393e5249542a70b308951ee2b8a00cfa3",
+    "question_sha256": "80113be0dc5e35a5877df23273ab24cdc9ac210cf9c8971e0a087b7adfc31d3c",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 6.030361461992191
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 4.417044187010207
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 0.3635408282279968
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 0.361983060836792
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": -5.4375
+        },
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": -5.86328125
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    "reranking_seconds": 0.024176838000130374,
+    "retrieval_seconds": 0.01937170700148272,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "569707ae5f3a32d5c881fabfdc3b6f5a9481e34009e90d047587017f7280ee26"
+}

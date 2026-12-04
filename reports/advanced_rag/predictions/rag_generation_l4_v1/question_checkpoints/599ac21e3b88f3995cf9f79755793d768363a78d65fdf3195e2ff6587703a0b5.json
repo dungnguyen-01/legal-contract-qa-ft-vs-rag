@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"The parties to this Agreement hereby agree that the law of the State of New York shall govern their rights and duties in whole without regard to the conflict of law provisions thereof (other than New York General Obligations Law Sections 5-1401 and 5-1402).\"]}",
+      "window_id": "RAG:QUESTION_64b8d6aadee94579e171050a01e5c22d4b5b447b74096d31a1a42eeddf7506d6:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 66,
+      "generation_time_seconds": 4.532627493999826,
+      "input_tokens": 5003,
+      "peak_gpu_memory_gib": 8.61205768585205,
+      "window_id": "RAG:QUESTION_64b8d6aadee94579e171050a01e5c22d4b5b447b74096d31a1a42eeddf7506d6:0000"
+    },
+    "specification": {
+      "context_sha256": "c49a917c5db14e4f6b8ed8c6bd923fa6cb881ac3d3c02dc7704f9223f61ecf94",
+      "contract_id": "CONTRACT_1914db4c36292a45df26e406dce19767f783b0da0ab1de40d0bc1cb2ecad8bc7",
+      "expected_input_tokens": 5003,
+      "partition": "validation",
+      "prompt_sha256": "b596b1643bda5273afd4d494622ccfc40f524958a7f29c636d5e8ed2960ad77d",
+      "question_id": "QUESTION_64b8d6aadee94579e171050a01e5c22d4b5b447b74096d31a1a42eeddf7506d6",
+      "window_id": "RAG:QUESTION_64b8d6aadee94579e171050a01e5c22d4b5b447b74096d31a1a42eeddf7506d6:0000"
+    }
+  },
+  "sha256": "65b0eee56b4dd88ea3368998c9a963c89b7bbb93b5bec5472eac5fe60f91785e"
+}

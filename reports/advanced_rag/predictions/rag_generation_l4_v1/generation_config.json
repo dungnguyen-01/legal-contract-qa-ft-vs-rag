@@ -1,0 +1,51 @@
+{
+  "attention_implementation": "sdpa",
+  "automatic_retry": false,
+  "batch_size": 1,
+  "context_plan_sha256": "59685399d20351d40f9c118cc6672747ee4ece05fe19fc90158c051d9d18dec7",
+  "expected_generations": 30,
+  "expected_questions": 30,
+  "fine_tuned_adapter_used": false,
+  "generation_parameters": {
+    "do_sample": false,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "max_new_tokens": 512,
+    "min_new_tokens": 0,
+    "no_repeat_ngram_size": 0,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "pad_token_id": 151643,
+    "repetition_penalty": 1.0,
+    "return_dict_in_generate": false,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "use_cache": true
+  },
+  "gold_answers_used": false,
+  "method": "ADVANCED_RAG",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "official_test_accessed": false,
+  "partition": "validation",
+  "precision": "float16",
+  "prompt_plan_sha256": "6aafac3272a460ceac5abbf56f65ca4a4cb4e508dcae651b4ac1330042b975e4",
+  "prompt_protocol_sha256": "c49f26c4ae78ced31beddbd288b4d456f8e9154d5e6a24354d7ffca462c42741",
+  "quantization": null,
+  "rag_config_sha256": "ba7539444df8a12c1674073c6b986f40cd7d8b1f978053715913d21093a390b4",
+  "random_seed": 42,
+  "retrieval_config_sha256": "5bdb62906a3618d4b199ed3fb59bd246d30e2cfe1ed146da6952fe691af52364",
+  "retrieval_evaluation_manifest_sha256": "acc154387ec472672368be99976c9436b356de1fb5946ef7ec15f465b91fadfc",
+  "runtime_environment": {
+    "cuda": "13.0",
+    "gpu": "NVIDIA L4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  },
+  "version": "1.0.0"
+}

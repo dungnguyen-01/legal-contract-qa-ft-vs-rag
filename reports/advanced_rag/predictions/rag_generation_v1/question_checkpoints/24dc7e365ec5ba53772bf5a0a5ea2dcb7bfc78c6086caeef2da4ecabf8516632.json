@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "51a7cd4238d591b3854d96df62de1e6d99c3aea8fa26bf6df430cfba16fc2015",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"This Reseller Agreement (the \\\"Agreement\\\") is entered into by and between McDATA and Reseller.\"]}",
+      "window_id": "RAG:QUESTION_e5b586044539e7cea130c057a194eabf6335e143e95e30ef39a374babe9c9fe7:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 28,
+      "generation_time_seconds": 4.2215469390000635,
+      "input_tokens": 4899,
+      "peak_gpu_memory_gib": 8.588325500488281,
+      "window_id": "RAG:QUESTION_e5b586044539e7cea130c057a194eabf6335e143e95e30ef39a374babe9c9fe7:0000"
+    },
+    "specification": {
+      "context_sha256": "32fbfb66882024d7ce4e0c2a4fa77f23df443d09f9b3381e2d8328c786b2641b",
+      "contract_id": "CONTRACT_b13612159cc7a207a7669ee6f3fa52835dad6ee72ed9f3c63166a72a4fff884e",
+      "expected_input_tokens": 4899,
+      "partition": "validation",
+      "prompt_sha256": "b0e6b9545e95a355a9fea3914251c3d0bf36d7802ea99c86f9d93b31febda550",
+      "question_id": "QUESTION_e5b586044539e7cea130c057a194eabf6335e143e95e30ef39a374babe9c9fe7",
+      "window_id": "RAG:QUESTION_e5b586044539e7cea130c057a194eabf6335e143e95e30ef39a374babe9c9fe7:0000"
+    }
+  },
+  "sha256": "028c1afb1561d55e8b912dacc648f44ba8005bfc3f5b666e0b52d7d88321bcfa"
+}

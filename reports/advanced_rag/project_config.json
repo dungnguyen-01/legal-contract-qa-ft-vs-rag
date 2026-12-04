@@ -1,0 +1,124 @@
+{
+  "context_budget": {
+    "maximum_formatted_input_tokens": 7648,
+    "maximum_generated_tokens": 512,
+    "nominal_context_tokens": 8192,
+    "operational_context_tokens": 8160
+  },
+  "datasets": {
+    "train_contracts": {
+      "path": "data/splits/train/contracts.parquet",
+      "rows": 320,
+      "sha256": "be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0"
+    },
+    "train_questions": {
+      "path": "data/splits/train/questions.parquet",
+      "rows": 13120,
+      "sha256": "02c6b51f18ea6605e5e8a408f2c27c1ca202bfcd9cc044c7d57e23d07e15a000"
+    },
+    "validation_contracts": {
+      "path": "data/splits/validation/contracts.parquet",
+      "rows": 80,
+      "sha256": "884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1"
+    },
+    "validation_questions": {
+      "path": "data/splits/validation/questions.parquet",
+      "rows": 3280,
+      "sha256": "fe7e18492eba79bd31baa5331a7c6d86942f7be4c9ae384c9f097acf5e0409cd"
+    }
+  },
+  "directories": {
+    "chunks": "data/advanced_rag/chunks",
+    "embeddings": "data/advanced_rag/embeddings",
+    "evaluation": "reports/advanced_rag/evaluation",
+    "indexes": "data/advanced_rag/indexes",
+    "predictions": "reports/advanced_rag/predictions",
+    "retrieval": "reports/advanced_rag/retrieval"
+  },
+  "generation_parameters": {
+    "do_sample": false,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "max_new_tokens": 512,
+    "min_new_tokens": 0,
+    "no_repeat_ngram_size": 0,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "pad_token_id": 151643,
+    "repetition_penalty": 1.0,
+    "return_dict_in_generate": false,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "use_cache": true
+  },
+  "llm_training_required": false,
+  "method": "ADVANCED_RAG",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_precision": "float16",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "official_test_accessed": false,
+  "paired_experiment_id": "d502ef01367a8f89461c7b9f45dfe87d7959ee22632ec02b215b30063f0d0a84",
+  "paired_sample_sha256": "a4712f9ebf912b141cc9b7ae72ad98bb913fc3b4b13328babac83da01f49da93",
+  "preferred_gpu": "NVIDIA L4",
+  "prompt_protocol_path": "reports/baseline/checkpoints/prompt_strategy/20261126T182156Z_a01dde1c/prompt_protocol_c49f26c4ae78ced3.json",
+  "prompt_protocol_sha256": "c49f26c4ae78ced31beddbd288b4d456f8e9154d5e6a24354d7ffca462c42741",
+  "random_seed": 42,
+  "retrieval_architecture": {
+    "configuration_status": "PENDING_VALIDATION",
+    "dense_retrieval": "SEMANTIC_EMBEDDINGS",
+    "fusion": "RECIPROCAL_RANK_FUSION",
+    "reranking": "CROSS_ENCODER",
+    "sparse_retrieval": "BM25"
+  },
+  "retrieval_scope": "ASSOCIATED_CONTRACT_ONLY",
+  "shared_framework_hashes": {
+    "__init__.py": "428b347b024c298d0f2cc31e67bed1e86a2856287d33ad6b1e3c830bc7ed9591",
+    "evaluation.py": "c4b2625966d4b0c7f8b1e2233b637e165d410ea1f6474e572ebe3701f8322f70",
+    "prediction_processing.py": "cbf79d3bc82280524a0246ea39f883cae956fb8bb61975d26ed8698fcf890ac6"
+  },
+  "shared_framework_path": "src/cuad_common_v1",
+  "source_artifacts": {
+    "baseline_handover_sha256": "856bca4fd3d93819d887acfdafe1d2c2bd33fc53c2eee28534e63346a4e6ba33",
+    "fine_tuning_handover_sha256": "f86662276a583b539ff68f1887cf9cca3a3cae78f0e956cb41131874c9acd239",
+    "original_project_config_sha256": "554122ace5e82f0f2e37f3401d96d595b307928543bb7fef36585b043d8ee8b1"
+  },
+  "use_fine_tuned_adapter": false,
+  "validation_question_ids": [
+    "QUESTION_71381b300e10fdedc4d7cb36e8c3cf2045fd61c142c05159fe0234b0eb98da9a",
+    "QUESTION_4cb96ae94dfb6a15457bfe9f82261964b5bcacd087bcce0191a0bf4c8a3b5f6f",
+    "QUESTION_27471fe0895567e517a72587a655cc6afb817192df5955c80ac48f50547a0ec5",
+    "QUESTION_414a991e35da43afce957d8283b196ceb27cac2a40284a1b7223ed3a9a526fed",
+    "QUESTION_e5b586044539e7cea130c057a194eabf6335e143e95e30ef39a374babe9c9fe7",
+    "QUESTION_49a6c2ea777746c19fa874e9e2a34d99cfb32605c8b0ff39152a949b5def99c4",
+    "QUESTION_210b4f2dcb05eb21ea9088f0ae492990cafee89d23f50e12ebf9a1ff14a3de81",
+    "QUESTION_3903a1dbf0234645d92ebb2f1f427f9125e6c1c5086226fe53cff39e231a5719",
+    "QUESTION_98da704900f5fa109762311069abc65cafb3fded23e15c443342f48a2dc10794",
+    "QUESTION_4c1560cb89ec43afd738fcdcb2861315eaab3b9684d77b2c825c6bda48777290",
+    "QUESTION_9ae9a807de68a57e851746d26324a3687cfaa30a581df85b8f3eaef14bceff08",
+    "QUESTION_b00108d00cb2fa1e338a6b2db9acb423cda9aefec85736c6dc105d0a1dcbd9a5",
+    "QUESTION_5a915d8291c975990614599cce474724a9f0785d59bdfc76fceb4276b36a22f8",
+    "QUESTION_5aba9f0e0bfd65ced54c155e5aa60cb5190dc4cfeacfbe14e3fc3aeb2d58321e",
+    "QUESTION_340b406bd5f4a9f91495d3fc00ccdf4e13a56403d06d96d0dc51579e8bae281a",
+    "QUESTION_64b8d6aadee94579e171050a01e5c22d4b5b447b74096d31a1a42eeddf7506d6",
+    "QUESTION_b5f91a5edc7f569ad7f27dabf1d94867444254afac86a457acb8f8b0b5ad6127",
+    "QUESTION_db2f50eb2f5bb48a8218415902d111ee4ad47f4e54c99fe17fc1ace944e08061",
+    "QUESTION_f47863c847bc9a4afffb125404fd60b3d96722cc37534121b7f8b59abca0dc87",
+    "QUESTION_61091c9880a35db748c2160be9a1cc07aee7e8db15786e58fbd0aee717795eae",
+    "QUESTION_cc7c64b002c7442fef87c91a6f232f469cc314f0f31498060f4e1ce8283a54d0",
+    "QUESTION_8141dac6d7ec7aeddb4a3bd346381ca15dfd1506d2df88469db5aad03fcff9d5",
+    "QUESTION_764a945d946ef5421e9ef42ec0059799f989aad19e127daa8b3d16e76e0d20a4",
+    "QUESTION_417729d6d9b253d9622743387df81c3a24f386efcb71d1ec032624cbebf54ae0",
+    "QUESTION_c57c2532a845c0d7b7ea8645019431092a87d6f3e1c3b57f75ee62969f0f0d43",
+    "QUESTION_b4fa62d2920962efcacadb980371481f74f54e2c7b9622d4cd9c192153959ab0",
+    "QUESTION_8f6c63b1beb65e7415b7dffc13139e8d617fe820a7c47763e8ce69100156d0b1",
+    "QUESTION_eb3bdb941e95073902c7520375b7929bc953eebb510704a3af8cb4d5bbcc8a86",
+    "QUESTION_520cc01c0a4488cf554cfcc4b2781713a8314ae171b3434335fc32b87655a61f",
+    "QUESTION_5031e203d7e7a1d7303abfd37a341b1c691dfcec4b14d367aab86abf95ca7bfb"
+  ],
+  "version": "1.0.0"
+}

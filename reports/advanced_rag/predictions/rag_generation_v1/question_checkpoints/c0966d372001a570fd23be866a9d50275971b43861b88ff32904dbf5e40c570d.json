@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "51a7cd4238d591b3854d96df62de1e6d99c3aea8fa26bf6df430cfba16fc2015",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"The term (\\\"Term\\\") of this Agreement shall be for one hundred eighty days (180) from the date set forth below unless Network 1 or Visa or MasterCard or Harris Bank doesn't approve Affiliate's ISO application, in which case, the Term will be 3 years. This Agreement will automatically renew for successive one-year terms unless terminated by either party by providing the other with 30 days written notice that this Agreement will not be renewed or Affiliate enters into a Processing agreement with Network 1 and an ISO Sponsorship agreement with Harris Bank in which case this Agreement will automatically terminate concurrent with the execution of such agreements.\"]}",
+      "window_id": "RAG:QUESTION_340b406bd5f4a9f91495d3fc00ccdf4e13a56403d06d96d0dc51579e8bae281a:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 134,
+      "generation_time_seconds": 11.487856240999918,
+      "input_tokens": 4899,
+      "peak_gpu_memory_gib": 8.588325500488281,
+      "window_id": "RAG:QUESTION_340b406bd5f4a9f91495d3fc00ccdf4e13a56403d06d96d0dc51579e8bae281a:0000"
+    },
+    "specification": {
+      "context_sha256": "6fc2b9fa1f488a4c2d66f789c9c289401d0dcfb4dc97c4630f74a5e7d9f1f98c",
+      "contract_id": "CONTRACT_42ae613e5bb22f1c5684f8215983db7ce2a1ae603db45a4b0d849f8942f9dc91",
+      "expected_input_tokens": 4899,
+      "partition": "validation",
+      "prompt_sha256": "52fb1e340cf0e83662158f6d1773a38178518a1324ca6028e5c4fbed3907cfcf",
+      "question_id": "QUESTION_340b406bd5f4a9f91495d3fc00ccdf4e13a56403d06d96d0dc51579e8bae281a",
+      "window_id": "RAG:QUESTION_340b406bd5f4a9f91495d3fc00ccdf4e13a56403d06d96d0dc51579e8bae281a:0000"
+    }
+  },
+  "sha256": "30428440f9cd0a7a94b5bfbd65938dd2c7a991310810870455053f83f26ecd31"
+}

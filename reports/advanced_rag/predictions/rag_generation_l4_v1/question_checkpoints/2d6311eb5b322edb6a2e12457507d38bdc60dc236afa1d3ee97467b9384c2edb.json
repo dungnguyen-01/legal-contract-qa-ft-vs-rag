@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"7.2 Termination. This Agreement or any Project Plan may be terminated: (a) by Magenta for any reason upon [***] written notice to Bachem; (b) by either Party if the other Party materially breaches a provision of this Agreement or a Project Plan, and fails to cure such breach within [***] following receipt of written notification of such breach from the non-breaching Party; (c) by either Party, immediately, if the other Party becomes insolvent, is dissolved or liquidated, makes a general assignment for the benefit of its creditors, or files or has filed against it, a petition in bankruptcy that is not dismissed within sixty days after filing, or has a receiver appointed for a substantial part of its assets; and (d) by a Party or the Parties pursuant to Section 13. In the event of termination pursuant to Section 7.2(a) or a termination by Bachem pursuant to Section 7.2(b), Bachem shall be compensated for Services rendered up to the date of termination. In the event of any other termination, the Parties shall negotiate in good faith to determine the appropriate amount to be paid by Magenta to Bachem (or refunded to Magenta by Bachem, as the case may be), in compensation for all Services rendered in accordance with this Agreement. In the event of Bachem's inability to supply the Product or a material breach by Bachem pursuant to Section 7.2(b), Bachem shall provide, without additional charge to Magenta, sufficient information and technology pertaining to its Services to Magenta and/or its technically competent designee, such that Magenta and/or its technically competent designee are enabled to continue Development Work and manufacture of the Product. The termination of any Project Plan may be independent of the termination of this Agreement.\"]}",
+      "window_id": "RAG:QUESTION_f47863c847bc9a4afffb125404fd60b3d96722cc37534121b7f8b59abca0dc87:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 373,
+      "generation_time_seconds": 19.950873108999986,
+      "input_tokens": 5205,
+      "peak_gpu_memory_gib": 8.653143882751465,
+      "window_id": "RAG:QUESTION_f47863c847bc9a4afffb125404fd60b3d96722cc37534121b7f8b59abca0dc87:0000"
+    },
+    "specification": {
+      "context_sha256": "16300ce94311fb04959a5910abf73f5343539a74e2368f4bbf096d70c1fb57ec",
+      "contract_id": "CONTRACT_eec65fcd95132c215de5d757ae80e7e6e048af2e33343f6e15a9eadbc75627f5",
+      "expected_input_tokens": 5205,
+      "partition": "validation",
+      "prompt_sha256": "76571288aca2345c4829db1cd2690429f4bf1d792fbba615f07b19d84c172073",
+      "question_id": "QUESTION_f47863c847bc9a4afffb125404fd60b3d96722cc37534121b7f8b59abca0dc87",
+      "window_id": "RAG:QUESTION_f47863c847bc9a4afffb125404fd60b3d96722cc37534121b7f8b59abca0dc87:0000"
+    }
+  },
+  "sha256": "22a1a2a53f534be0fb027daf680758e7410cdbc9664bd706fc9313c32ee91d10"
+}

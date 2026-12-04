@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"At no time during or after the term of this Agreement will the Distributor challenge or assist others to challenge JRVS Trademarks or the registration thereof or attempt to register any trademarks, marks or trade names confusingly similar to those of JRVS.\", \"The Distributor will not challenge any intellectual property rights claimed by JRVS in such trademarks.\"]}",
+      "window_id": "RAG:QUESTION_71381b300e10fdedc4d7cb36e8c3cf2045fd61c142c05159fe0234b0eb98da9a:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 74,
+      "generation_time_seconds": 5.690835415000038,
+      "input_tokens": 4651,
+      "peak_gpu_memory_gib": 8.537099838256836,
+      "window_id": "RAG:QUESTION_71381b300e10fdedc4d7cb36e8c3cf2045fd61c142c05159fe0234b0eb98da9a:0000"
+    },
+    "specification": {
+      "context_sha256": "da56a0b48eec95b7d6a6c87ce46e84589e9d4e05febf1299a79e8f60bce54742",
+      "contract_id": "CONTRACT_defee8695f6aab9389fab7e5787a43b583db560688d8dcc698859c12903c4c6c",
+      "expected_input_tokens": 4651,
+      "partition": "validation",
+      "prompt_sha256": "c6636f4b1033c25341fa454a554bdd1f9616e09f80b2488873c9f1ba8e1cfa09",
+      "question_id": "QUESTION_71381b300e10fdedc4d7cb36e8c3cf2045fd61c142c05159fe0234b0eb98da9a",
+      "window_id": "RAG:QUESTION_71381b300e10fdedc4d7cb36e8c3cf2045fd61c142c05159fe0234b0eb98da9a:0000"
+    }
+  },
+  "sha256": "f60f626f894ec13b257f06dcb9beaadbb650b7a941a593f6d30f3d6e49551fb8"
+}

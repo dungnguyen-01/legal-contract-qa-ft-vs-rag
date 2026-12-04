@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "51a7cd4238d591b3854d96df62de1e6d99c3aea8fa26bf6df430cfba16fc2015",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"This CONSULTING AGREEMENT (\"Agreement\") effective as of this 1st day of March 2020 is hereby entered into between Gunston Consulting, LLC (\"CONSULTANT\"), a Virginia limited liability company, and Medalist Diversified REIT, Inc. (\"REIT\" or the \"Company\"), a Maryland corporation, collectively the \\\"Parties\\\".\"]}",
+      "window_id": "RAG:QUESTION_27471fe0895567e517a72587a655cc6afb817192df5955c80ac48f50547a0ec5:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 83,
+      "generation_time_seconds": 7.288162899999975,
+      "input_tokens": 4706,
+      "peak_gpu_memory_gib": 8.551758766174316,
+      "window_id": "RAG:QUESTION_27471fe0895567e517a72587a655cc6afb817192df5955c80ac48f50547a0ec5:0000"
+    },
+    "specification": {
+      "context_sha256": "6b984b02f048137aab4cce210ce3002648fe756744bc75ec6ab83b2168f1e18d",
+      "contract_id": "CONTRACT_00d4100595b6258d4a0639b9640eb7054b500d84c0485dea9024a9bc76a8bdff",
+      "expected_input_tokens": 4706,
+      "partition": "validation",
+      "prompt_sha256": "91512c9cb2e4fd5671bbbe9d511e3cae0454268e1d2e30a7a4683c60e92c5813",
+      "question_id": "QUESTION_27471fe0895567e517a72587a655cc6afb817192df5955c80ac48f50547a0ec5",
+      "window_id": "RAG:QUESTION_27471fe0895567e517a72587a655cc6afb817192df5955c80ac48f50547a0ec5:0000"
+    }
+  },
+  "sha256": "6d2c01e9ceb9229d4325475ba656bb0c4f38d474a81f11ff48f725ed82c7d649"
+}

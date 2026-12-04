@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "category": "No-Solicit Of Customers",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+    "maximum_reranker_input_tokens": 494,
+    "partition": "test",
+    "question_id": "QUESTION_6ff7eb44ad61b75016ec9a2d8f145fc1571b9457c39900e8fc27f52fc1231e0d",
+    "question_sha256": "8028018d5c30059c17930c65c0ee7d5cb095c24e60b7faaf6bf86ecac0447321",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 4.1293112523089786
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 3.4441934640126046
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 0.3808855712413788
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 0.36911848187446594
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": -6.390625
+        },
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": -6.55859375
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 2811,
+          "char_start": 1417,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0001",
+          "chunk_tokens": 290,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 1,
+          "score": 0.03278688524590164
+        },
+        {
+          "char_end": 1906,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_33df36be3890377b0d92b21ad5eab450d4df8d5890341c1efd208a7bb270c034",
+          "rank": 2,
+          "score": 0.03225806451612903
+        }
+      ]
+    },
+    "reranking_seconds": 0.023936317000334384,
+    "retrieval_seconds": 0.018641934999322984,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "ff06b43a013f9702b5aa1f46183a48bed9a4b6d509f4136dcda94adf163954b8"
+}

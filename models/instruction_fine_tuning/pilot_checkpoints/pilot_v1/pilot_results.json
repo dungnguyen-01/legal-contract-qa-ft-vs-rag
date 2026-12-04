@@ -1,0 +1,15 @@
+{
+  "status": "PILOT_TRAINING_COMPLETE",
+  "training_examples": 32,
+  "optimizer_steps": 4,
+  "training_sequence_tokens": 205249,
+  "maximum_sequence_length": 8127,
+  "initial_logged_loss": 0.836832582950592,
+  "final_logged_loss": 0.18240651488304138,
+  "mean_logged_loss": 0.40377386659383774,
+  "recorded_checkpoint_intervals_seconds": 340.08302538299984,
+  "peak_allocated_memory_gib": 9.054985046386719,
+  "estimated_sequence_tokens_per_second": 603.5261529705858,
+  "final_checkpoint": "models/instruction_fine_tuning/pilot_checkpoints/pilot_v1/checkpoint-4",
+  "official_test_accessed": false
+}

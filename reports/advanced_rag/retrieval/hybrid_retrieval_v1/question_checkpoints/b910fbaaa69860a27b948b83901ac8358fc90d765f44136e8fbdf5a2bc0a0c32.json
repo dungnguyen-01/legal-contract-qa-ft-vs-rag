@@ -1,0 +1,204 @@
+{
+  "payload": {
+    "category": "Insurance",
+    "config_sha256": "8594f6e117250acfadeff54c3334007fead505026213c35448602b6a2f441522",
+    "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+    "maximum_reranker_input_tokens": 528,
+    "partition": "train",
+    "question_id": "QUESTION_290fb7ec52556826ed4aaea5704591e9bb762892eb1e5e4c8edddc2bfce66957",
+    "question_type": "UNANSWERABLE",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 5629,
+          "char_start": 3907,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0003",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 1,
+          "score": 6.328342304942185
+        },
+        {
+          "char_end": 4412,
+          "char_start": 2446,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0002",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 2,
+          "score": 6.251024705197951
+        },
+        {
+          "char_end": 2944,
+          "char_start": 1121,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0001",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 3,
+          "score": 5.575047121822117
+        },
+        {
+          "char_end": 1551,
+          "char_start": 0,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 4,
+          "score": 3.726393213758176
+        },
+        {
+          "char_end": 5712,
+          "char_start": 5336,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0004",
+          "chunk_tokens": 111,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 5,
+          "score": 0.5500157349868249
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 4412,
+          "char_start": 2446,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0002",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 1,
+          "score": 0.5199551582336426
+        },
+        {
+          "char_end": 5629,
+          "char_start": 3907,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0003",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 2,
+          "score": 0.47829777002334595
+        },
+        {
+          "char_end": 2944,
+          "char_start": 1121,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0001",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 3,
+          "score": 0.46120133996009827
+        },
+        {
+          "char_end": 1551,
+          "char_start": 0,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 4,
+          "score": 0.42590224742889404
+        },
+        {
+          "char_end": 5712,
+          "char_start": 5336,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0004",
+          "chunk_tokens": 111,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 5,
+          "score": 0.41523194313049316
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 4412,
+          "char_start": 2446,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0002",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 1,
+          "score": -5.453125
+        },
+        {
+          "char_end": 5629,
+          "char_start": 3907,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0003",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 2,
+          "score": -6.16015625
+        },
+        {
+          "char_end": 1551,
+          "char_start": 0,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 3,
+          "score": -6.3203125
+        },
+        {
+          "char_end": 2944,
+          "char_start": 1121,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0001",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 4,
+          "score": -7.21875
+        },
+        {
+          "char_end": 5712,
+          "char_start": 5336,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0004",
+          "chunk_tokens": 111,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 5,
+          "score": -8.1640625
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 4412,
+          "char_start": 2446,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0002",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 1,
+          "score": 0.03252247488101534
+        },
+        {
+          "char_end": 5629,
+          "char_start": 3907,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0003",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 2,
+          "score": 0.03252247488101534
+        },
+        {
+          "char_end": 2944,
+          "char_start": 1121,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0001",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 3,
+          "score": 0.031746031746031744
+        },
+        {
+          "char_end": 1551,
+          "char_start": 0,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 4,
+          "score": 0.03125
+        },
+        {
+          "char_end": 5712,
+          "char_start": 5336,
+          "chunk_id": "train:CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee:0004",
+          "chunk_tokens": 111,
+          "contract_id": "CONTRACT_f472689ea796c2becb882fee8be93608f3c2191bae6efb59e164044ec55dc1ee",
+          "rank": 5,
+          "score": 0.03076923076923077
+        }
+      ]
+    },
+    "reranking_seconds": 0.11247936300060246,
+    "retrieval_seconds": 0.026734707999821694
+  },
+  "sha256": "4d3cd4fd8f2ee377a7d3391bede41344579738350610294e5d09bff8ad4eb761"
+}

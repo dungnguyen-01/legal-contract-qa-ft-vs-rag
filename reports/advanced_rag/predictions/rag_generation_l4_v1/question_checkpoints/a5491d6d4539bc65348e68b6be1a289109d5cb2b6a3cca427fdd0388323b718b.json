@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"In the event that the Company's Total Adjusted Capital for each of the Company's first and third fiscal quarters (as determined based on the Company's first and third fiscal quarterly filed statutory financial statements, respectively, subject to any adjustments or modifications thereto required by the Domiciliary State's insurance department or the Company's independent auditors) falls below the Specified Minimum Percentage of the Company's projected Company Action Level RBC (in each case as estimated by the Company as of the end of each such first and third fiscal quarters, as the case may be, taking into account (for purposes of such estimation) facts and circumstances occurring after the end of such fiscal quarter but before such time as AIG would be obligated pursuant to paragraph 3 to make a contribution), AIG shall, within the respective time periods set forth under paragraph 3, in accordance with paragraph 4 and in compliance with applicable law, provide to the Company cash, cash equivalents, securities or other instruments that qualify (as admitted assets) for purposes of calculating the Company's Total Adjusted Capital, as a contribution and not as a loan, in an amount such that the Company's Total Adjusted Capital as of the end of each of the Company's second and fourth fiscal quarter, as the case may be, will be projected to be at least equal to the Specified Minimum Percentage of the Company's Company Action Level RBC. Notwithstanding the foregoing, AIG may, at any time as it deems necessary in its sole discretion and in compliance with applicable law, make a contribution to the Company in such amount as is required for the Company's Total Adjusted Capital to equal a percentage of its Company Action Level RBC determined to be appropriate by the Company and AIG.\", \"The Specified Minimum Percentage shall equal 385% of the Company's Company Action Level RBC.\"]}",
+      "window_id": "RAG:QUESTION_4cb96ae94dfb6a15457bfe9f82261964b5bcacd087bcce0191a0bf4c8a3b5f6f:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 381,
+      "generation_time_seconds": 20.099434363,
+      "input_tokens": 3360,
+      "peak_gpu_memory_gib": 8.263166427612305,
+      "window_id": "RAG:QUESTION_4cb96ae94dfb6a15457bfe9f82261964b5bcacd087bcce0191a0bf4c8a3b5f6f:0000"
+    },
+    "specification": {
+      "context_sha256": "4ec6ade43e623807e2d21951b938a1f46b975b881b4fdee404782d678d3ed5b2",
+      "contract_id": "CONTRACT_4ec6ade43e623807e2d21951b938a1f46b975b881b4fdee404782d678d3ed5b2",
+      "expected_input_tokens": 3360,
+      "partition": "validation",
+      "prompt_sha256": "d7292b6e5d682eea79bd821047bbb7b3ad97e98ac2a05415cfe1e7f42e929cfd",
+      "question_id": "QUESTION_4cb96ae94dfb6a15457bfe9f82261964b5bcacd087bcce0191a0bf4c8a3b5f6f",
+      "window_id": "RAG:QUESTION_4cb96ae94dfb6a15457bfe9f82261964b5bcacd087bcce0191a0bf4c8a3b5f6f:0000"
+    }
+  },
+  "sha256": "b7d32647835e7f562017d3b68c3591ec13b392ea29f2cf231d09ccc5aedd9ca3"
+}

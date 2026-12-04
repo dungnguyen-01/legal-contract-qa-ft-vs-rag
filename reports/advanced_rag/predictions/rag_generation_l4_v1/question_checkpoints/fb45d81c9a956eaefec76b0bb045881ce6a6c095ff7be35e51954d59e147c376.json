@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": []}",
+      "window_id": "RAG:QUESTION_b4fa62d2920962efcacadb980371481f74f54e2c7b9622d4cd9c192153959ab0:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 6,
+      "generation_time_seconds": 1.5455257389999133,
+      "input_tokens": 5302,
+      "peak_gpu_memory_gib": 8.673388481140137,
+      "window_id": "RAG:QUESTION_b4fa62d2920962efcacadb980371481f74f54e2c7b9622d4cd9c192153959ab0:0000"
+    },
+    "specification": {
+      "context_sha256": "73a37fff10ae00e26becdbb39d798ec6c57b791423ed56d76485c99540dd1b92",
+      "contract_id": "CONTRACT_920be40f24a6f9ac6cd8a438ef3932ae275589b0433f6a7a55241cf8ea865495",
+      "expected_input_tokens": 5302,
+      "partition": "validation",
+      "prompt_sha256": "56ca0e0c395ead8050ccdfc038b3be2f3b645cba7e6156569638da2b408037dd",
+      "question_id": "QUESTION_b4fa62d2920962efcacadb980371481f74f54e2c7b9622d4cd9c192153959ab0",
+      "window_id": "RAG:QUESTION_b4fa62d2920962efcacadb980371481f74f54e2c7b9622d4cd9c192153959ab0:0000"
+    }
+  },
+  "sha256": "b299057dfad70b6c02da7fd6b9c260710c8b568160f6ae6e63f5f9c495f4d946"
+}

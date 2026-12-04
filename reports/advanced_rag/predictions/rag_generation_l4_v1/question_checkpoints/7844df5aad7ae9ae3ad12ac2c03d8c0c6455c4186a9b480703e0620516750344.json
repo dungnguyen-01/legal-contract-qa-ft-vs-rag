@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"8.05     GOVERNING  LAW.  All  disputes  or  claims  by  Payment  Data  Systems hereunder  shall be resolved by arbitration in McLean, Virginia, pursuant to the rules of the American Arbitration Association. All disputes or claims by NETWORK 1  hereunder shall be resolved by arbitration in San Antonio, Texas, pursuant to the  rules  of  the  American  Arbitration  Association.\", \"8.06     ARBITRATION.  All  disputes  or  claims  hereunder shall be resolved by arbitration  in  McLean,  Virginia,  pursuant  to  the  rules  of  the  American  Arbitration  Association.\"]}",
+      "window_id": "RAG:QUESTION_414a991e35da43afce957d8283b196ceb27cac2a40284a1b7223ed3a9a526fed:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 152,
+      "generation_time_seconds": 8.81601996099971,
+      "input_tokens": 4699,
+      "peak_gpu_memory_gib": 8.552364349365234,
+      "window_id": "RAG:QUESTION_414a991e35da43afce957d8283b196ceb27cac2a40284a1b7223ed3a9a526fed:0000"
+    },
+    "specification": {
+      "context_sha256": "3be9c6960b7938d9623ba518d5b8dd74865d4a6211fe420bb858e082f11ad8ff",
+      "contract_id": "CONTRACT_42ae613e5bb22f1c5684f8215983db7ce2a1ae603db45a4b0d849f8942f9dc91",
+      "expected_input_tokens": 4699,
+      "partition": "validation",
+      "prompt_sha256": "58742ef0e42e990b89e36b5ee23cba238b66204e71af813ba139004a6f757219",
+      "question_id": "QUESTION_414a991e35da43afce957d8283b196ceb27cac2a40284a1b7223ed3a9a526fed",
+      "window_id": "RAG:QUESTION_414a991e35da43afce957d8283b196ceb27cac2a40284a1b7223ed3a9a526fed:0000"
+    }
+  },
+  "sha256": "0fd8b8a53f8351fb1373fa3831fe3a6712d55a0def4caf05f9eba7149506904e"
+}

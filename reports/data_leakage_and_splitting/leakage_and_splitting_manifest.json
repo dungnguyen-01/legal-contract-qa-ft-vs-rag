@@ -1,0 +1,771 @@
+{
+  "data_retention": [
+    {
+      "Before Resolution": 407,
+      "Excluded": 7,
+      "Metric": "Contracts",
+      "Reduction (%)": 1.72,
+      "Retained": 400,
+      "Retention (%)": 98.28
+    },
+    {
+      "Before Resolution": 16687,
+      "Excluded": 287,
+      "Metric": "Questions",
+      "Reduction (%)": 1.72,
+      "Retained": 16400,
+      "Retention (%)": 98.28
+    },
+    {
+      "Before Resolution": 5449,
+      "Excluded": 71,
+      "Metric": "Answerable Questions",
+      "Reduction (%)": 1.3,
+      "Retained": 5378,
+      "Retention (%)": 98.7
+    },
+    {
+      "Before Resolution": 11238,
+      "Excluded": 216,
+      "Metric": "Unanswerable Questions",
+      "Reduction (%)": 1.92,
+      "Retained": 11022,
+      "Retention (%)": 98.08
+    },
+    {
+      "Before Resolution": 11166,
+      "Excluded": 177,
+      "Metric": "Answer Spans",
+      "Reduction (%)": 1.59,
+      "Retained": 10989,
+      "Retention (%)": 98.41
+    },
+    {
+      "Before Resolution": 22404,
+      "Excluded": 393,
+      "Metric": "Source QA Records",
+      "Reduction (%)": 1.75,
+      "Retained": 22011,
+      "Retention (%)": 98.25
+    }
+  ],
+  "dataset": "CUAD-QA",
+  "experimental_partitions": [
+    {
+      "Answer Spans": 8778,
+      "Answerable Questions": 4244,
+      "Contracts": 320,
+      "Document Families": 309,
+      "Partition": "train",
+      "Processed Questions": 13120,
+      "Raw Test QA Rows": null,
+      "Source QA References": 17654,
+      "Unanswerable Questions": 8876
+    },
+    {
+      "Answer Spans": 2211,
+      "Answerable Questions": 1134,
+      "Contracts": 80,
+      "Document Families": 78,
+      "Partition": "validation",
+      "Processed Questions": 3280,
+      "Raw Test QA Rows": null,
+      "Source QA References": 4357,
+      "Unanswerable Questions": 2146
+    },
+    {
+      "Answer Spans": null,
+      "Answerable Questions": null,
+      "Contracts": 102,
+      "Document Families": 102,
+      "Partition": "test",
+      "Processed Questions": null,
+      "Raw Test QA Rows": 4182,
+      "Source QA References": null,
+      "Unanswerable Questions": null
+    }
+  ],
+  "export_summary": {
+    "artifact_count": 48,
+    "artifact_paths_relative_to": "PROJECT_ROOT",
+    "format_counts": {
+      "csv": 30,
+      "parquet": 4,
+      "pdf": 7,
+      "png": 7
+    },
+    "total_size_bytes": 134002813,
+    "verified_checksums": 48
+  },
+  "exported_artifacts": [
+    {
+      "Artifact": "train_contracts",
+      "Columns": 10,
+      "File Size (Bytes)": 7669050,
+      "Format": "parquet",
+      "Path": "data/splits/train/contracts.parquet",
+      "Rows": 320,
+      "SHA-256": "be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0"
+    },
+    {
+      "Artifact": "train_questions",
+      "Columns": 16,
+      "File Size (Bytes)": 2561739,
+      "Format": "parquet",
+      "Path": "data/splits/train/questions.parquet",
+      "Rows": 13120,
+      "SHA-256": "02c6b51f18ea6605e5e8a408f2c27c1ca202bfcd9cc044c7d57e23d07e15a000"
+    },
+    {
+      "Artifact": "validation_contracts",
+      "Columns": 10,
+      "File Size (Bytes)": 1777423,
+      "Format": "parquet",
+      "Path": "data/splits/validation/contracts.parquet",
+      "Rows": 80,
+      "SHA-256": "884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1"
+    },
+    {
+      "Artifact": "validation_questions",
+      "Columns": 16,
+      "File Size (Bytes)": 658038,
+      "Format": "parquet",
+      "Path": "data/splits/validation/questions.parquet",
+      "Rows": 3280,
+      "SHA-256": "fe7e18492eba79bd31baa5331a7c6d86942f7be4c9ae384c9f097acf5e0409cd"
+    },
+    {
+      "Artifact": "candidate_distribution_by_detection_method",
+      "Columns": null,
+      "File Size (Bytes)": 18410,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/candidate_distribution_by_detection_method.pdf",
+      "Rows": null,
+      "SHA-256": "544b56c4478bedb3257bfa94b6d87b9b6f94917d4710952426338742e91017cf"
+    },
+    {
+      "Artifact": "candidate_distribution_by_detection_method",
+      "Columns": null,
+      "File Size (Bytes)": 115348,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/candidate_distribution_by_detection_method.png",
+      "Rows": null,
+      "SHA-256": "cd6038debb767c32a2b33f8dc211b6b0f1159c8228931c469379235cd36b5304"
+    },
+    {
+      "Artifact": "category_level_answerability_comparison",
+      "Columns": null,
+      "File Size (Bytes)": 23381,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/category_level_answerability_comparison.pdf",
+      "Rows": null,
+      "SHA-256": "a6533debcdbe73f9f56544a5e0319c1a7f7dc1183748f264abf9af676acca77e"
+    },
+    {
+      "Artifact": "category_level_answerability_comparison",
+      "Columns": null,
+      "File Size (Bytes)": 443661,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/category_level_answerability_comparison.png",
+      "Rows": null,
+      "SHA-256": "45ff9a26055d6512613e5468ab36e69cd8aee5b8cd5e3bda6c15fe68c7b597c7"
+    },
+    {
+      "Artifact": "cross_partition_cosine_and_containment",
+      "Columns": null,
+      "File Size (Bytes)": 594561,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/cross_partition_cosine_and_containment.pdf",
+      "Rows": null,
+      "SHA-256": "3ddf8419a649ba76a5003b2c795da7348b6fd6bdfd4e2c0677dbf91844adf648"
+    },
+    {
+      "Artifact": "cross_partition_cosine_and_containment",
+      "Columns": null,
+      "File Size (Bytes)": 287665,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/cross_partition_cosine_and_containment.png",
+      "Rows": null,
+      "SHA-256": "aca5eef56195fe6b7e7033f15c84b5ed4a91d12805bed05782e8c3db7868b039"
+    },
+    {
+      "Artifact": "final_dataset_distribution",
+      "Columns": null,
+      "File Size (Bytes)": 16872,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/final_dataset_distribution.pdf",
+      "Rows": null,
+      "SHA-256": "066477369d83605a2c5b6136dccf793648c7d30a23c0e4d1b1c5a6b3b17d33f1"
+    },
+    {
+      "Artifact": "final_dataset_distribution",
+      "Columns": null,
+      "File Size (Bytes)": 87154,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/final_dataset_distribution.png",
+      "Rows": null,
+      "SHA-256": "63f4cd8d9bad683847e10948bbbb36474154283628cb82217fad2e6dcc9c1485"
+    },
+    {
+      "Artifact": "leakage_candidates_before_after",
+      "Columns": null,
+      "File Size (Bytes)": 17776,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/leakage_candidates_before_after.pdf",
+      "Rows": null,
+      "SHA-256": "7e4e943307570b947987c00dba0bc88213cd26ecd2bcdebafebed583c0f58e04"
+    },
+    {
+      "Artifact": "leakage_candidates_before_after",
+      "Columns": null,
+      "File Size (Bytes)": 92703,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/leakage_candidates_before_after.png",
+      "Rows": null,
+      "SHA-256": "463380e73cebc0ffa10abc707310af40b0922a6938ae7b5d26a4f4304862845e"
+    },
+    {
+      "Artifact": "pairwise_document_cosine_similarity_distribution",
+      "Columns": null,
+      "File Size (Bytes)": 18850,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/pairwise_document_cosine_similarity_distribution.pdf",
+      "Rows": null,
+      "SHA-256": "19731c71da975626f072f48394a5f3f6e65d2b322e8bec6c4b437a0400457183"
+    },
+    {
+      "Artifact": "pairwise_document_cosine_similarity_distribution",
+      "Columns": null,
+      "File Size (Bytes)": 142919,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/pairwise_document_cosine_similarity_distribution.png",
+      "Rows": null,
+      "SHA-256": "ad36b6723c7029c76d11f2007b03fd77161283a65184f2f25667f072cabdc05e"
+    },
+    {
+      "Artifact": "question_type_distribution_by_split",
+      "Columns": null,
+      "File Size (Bytes)": 21851,
+      "Format": "pdf",
+      "Path": "results/figures/data_leakage_and_splitting/question_type_distribution_by_split.pdf",
+      "Rows": null,
+      "SHA-256": "c836301417f77daa0d992ba27942d001ffe033902a8bed04b6f795cbdc8dcdb6"
+    },
+    {
+      "Artifact": "question_type_distribution_by_split",
+      "Columns": null,
+      "File Size (Bytes)": 103688,
+      "Format": "png",
+      "Path": "results/figures/data_leakage_and_splitting/question_type_distribution_by_split.png",
+      "Rows": null,
+      "SHA-256": "c17e3b56f1eacb922b7956d34afc726b724be5f9dd15ff4d304b0c85e55e27b0"
+    },
+    {
+      "Artifact": "category_support_review",
+      "Columns": 13,
+      "File Size (Bytes)": 4446,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/category_support_review.csv",
+      "Rows": 41,
+      "SHA-256": "3dc91dbd419a00fa49daeb6d77256fc24295b4245b4246ae40fd2a99dac181d7"
+    },
+    {
+      "Artifact": "cross_partition_leakage_comparison",
+      "Columns": 6,
+      "File Size (Bytes)": 185,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/cross_partition_leakage_comparison.csv",
+      "Rows": 2,
+      "SHA-256": "8ae500150d83380b9ab245c94e887aea1db999a8664c8f8ac5b9b37e4a0daa64"
+    },
+    {
+      "Artifact": "development_dataset_export",
+      "Columns": 12,
+      "File Size (Bytes)": 853,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/development_dataset_export.csv",
+      "Rows": 4,
+      "SHA-256": "361f595302c9fa504228188c153265c3ae5d45afae30d143f4169e95a061700e"
+    },
+    {
+      "Artifact": "development_export_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 518,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/development_export_validation.csv",
+      "Rows": 11,
+      "SHA-256": "b90594c80a098601fc98b6f30fa33d131e0980fe4241647ad1b17002aa7ef251"
+    },
+    {
+      "Artifact": "development_source_integrity",
+      "Columns": 4,
+      "File Size (Bytes)": 184,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/development_source_integrity.csv",
+      "Rows": 3,
+      "SHA-256": "b774f52b6a19b8417d544067d7df7f9e4d2ff2ef783f55c687da9717e632c305"
+    },
+    {
+      "Artifact": "document_pair_screening_scores",
+      "Columns": 24,
+      "File Size (Bytes)": 80195500,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/document_pair_screening_scores.csv",
+      "Rows": 129286,
+      "SHA-256": "d62ee5cfc6d9b4412c358e18f0c102a3107918a421b2ac533074d38bddb3b217"
+    },
+    {
+      "Artifact": "excluded_contract_audit",
+      "Columns": 5,
+      "File Size (Bytes)": 2671,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/excluded_contract_audit.csv",
+      "Rows": 7,
+      "SHA-256": "184130730fb4bd35a05e8e04b0240fc6114b6e5609023622f9c45347f1ecd2ec"
+    },
+    {
+      "Artifact": "family_reconstruction_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 707,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/family_reconstruction_validation.csv",
+      "Rows": 14,
+      "SHA-256": "87b9dcdc2b7fbc3e1c79cd3b1ad8b0c25cc5df12bea8d7a2a13e6c3b37d62eff"
+    },
+    {
+      "Artifact": "final_cross_partition_pairs",
+      "Columns": 15,
+      "File Size (Bytes)": 39019592,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_cross_partition_pairs.csv",
+      "Rows": 66400,
+      "SHA-256": "8092d9e67e2d3bb61c403c262755909e4b9e2d35f6ef4c5e986e0ea90ae4a31f"
+    },
+    {
+      "Artifact": "final_cross_partition_similarity",
+      "Columns": 13,
+      "File Size (Bytes)": 548,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_cross_partition_similarity.csv",
+      "Rows": 3,
+      "SHA-256": "e48a96c8afdaee956c671c53c269d6488ace1ab96cd5b6fadb7ae441d0e7028f"
+    },
+    {
+      "Artifact": "final_cross_partition_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 569,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_cross_partition_validation.csv",
+      "Rows": 12,
+      "SHA-256": "f44817dc2998cf0737cc101b461501983cbdfeb8390598faa6f3b90b90d71f4f"
+    },
+    {
+      "Artifact": "final_document_inventory",
+      "Columns": 5,
+      "File Size (Bytes)": 116444,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_document_inventory.csv",
+      "Rows": 502,
+      "SHA-256": "4afa3c9ac745e1ef86e5d6a7ec4f922006e615d77f3630ad040415643da8f16d"
+    },
+    {
+      "Artifact": "final_leakage_stage_validation",
+      "Columns": 5,
+      "File Size (Bytes)": 167,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_leakage_stage_validation.csv",
+      "Rows": 2,
+      "SHA-256": "cff4f21a6ea769cea1a2243323529405fc01c12ee2aa25e2a8778d8c685ce59a"
+    },
+    {
+      "Artifact": "final_leakage_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 655,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_leakage_validation.csv",
+      "Rows": 13,
+      "SHA-256": "cf01f53257cc4a8a3dd888f1da9e76bb53a0ff0196a61e325b5ce350c81b085a"
+    },
+    {
+      "Artifact": "final_partition_isolation",
+      "Columns": 4,
+      "File Size (Bytes)": 134,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_partition_isolation.csv",
+      "Rows": 3,
+      "SHA-256": "18bd55c6953a65134948a50d66efbe530ee90e47c33b4a66df3fd9b711dc6349"
+    },
+    {
+      "Artifact": "final_partition_summary",
+      "Columns": 9,
+      "File Size (Bytes)": 283,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_partition_summary.csv",
+      "Rows": 3,
+      "SHA-256": "40afab02cf0150703cef980d6f55d3eed514fb5883220028ec491e7c7c1c859d"
+    },
+    {
+      "Artifact": "final_preservation_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 199,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_preservation_validation.csv",
+      "Rows": 4,
+      "SHA-256": "d8b587b9e18b6a9c4813031474c594b881d4012210a0857129b091ef0aad8bbc"
+    },
+    {
+      "Artifact": "final_remaining_leakage_candidates",
+      "Columns": 15,
+      "File Size (Bytes)": 224,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_remaining_leakage_candidates.csv",
+      "Rows": 0,
+      "SHA-256": "d3f1b7c2aadd99aca8fd6afcb4dba200ffee9cacd02c774a204e912c58a8a3a2"
+    },
+    {
+      "Artifact": "final_source_accounting",
+      "Columns": 4,
+      "File Size (Bytes)": 153,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/final_source_accounting.csv",
+      "Rows": 4,
+      "SHA-256": "27c919dc0423a411b85deb379b9e6479f267a403884e48a3d7e1a5d8dc54c23d"
+    },
+    {
+      "Artifact": "leakage_resolution_retention",
+      "Columns": 6,
+      "File Size (Bytes)": 317,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/leakage_resolution_retention.csv",
+      "Rows": 6,
+      "SHA-256": "8c081159da365a2c3315576352d00db445f92062d98732b23122118eb107824d"
+    },
+    {
+      "Artifact": "leakage_resolution_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 747,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/leakage_resolution_validation.csv",
+      "Rows": 15,
+      "SHA-256": "1874a7d1c9c63a446718ea4d5a79491fa337dadb29fd193f5107b024a0de4d75"
+    },
+    {
+      "Artifact": "research_statistics_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 477,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/research_statistics_validation.csv",
+      "Rows": 10,
+      "SHA-256": "0a2e8be852df1707bc36b0555b43b022f6b00dcbf955635182114bb6e0cc9358"
+    },
+    {
+      "Artifact": "research_visualization_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 345,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/research_visualization_validation.csv",
+      "Rows": 7,
+      "SHA-256": "56386e010b1878a90ca4bd28ff77dd0cdf3cd35eff0ec6b095d14d596d57cd60"
+    },
+    {
+      "Artifact": "split_answerability",
+      "Columns": 8,
+      "File Size (Bytes)": 331,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/split_answerability.csv",
+      "Rows": 2,
+      "SHA-256": "312aa75d3cd5b2e9c64881b4bc9b4a632636378046cc6edf4f4b434a5e667514"
+    },
+    {
+      "Artifact": "split_assignment_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 524,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/split_assignment_validation.csv",
+      "Rows": 12,
+      "SHA-256": "dd2bf678409ebdf52a1695292cdacca3a11e832e03d5a9a1b11176cc172d4a8e"
+    },
+    {
+      "Artifact": "split_category_comparison",
+      "Columns": 12,
+      "File Size (Bytes)": 3136,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/split_category_comparison.csv",
+      "Rows": 41,
+      "SHA-256": "005c8d913f835f66e36daf54cc2279dd940ef78cd6e44193eab0bd26d2b89a65"
+    },
+    {
+      "Artifact": "split_construction_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 1033,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/split_construction_validation.csv",
+      "Rows": 22,
+      "SHA-256": "303a5c53a2bdef75208ce0e30066d72c7a46f3806c2935effcfe30419be38a7f"
+    },
+    {
+      "Artifact": "split_distribution_validation",
+      "Columns": 3,
+      "File Size (Bytes)": 484,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/split_distribution_validation.csv",
+      "Rows": 10,
+      "SHA-256": "620bed827809fd338db62776270459c529e225615138353753c796bc4399852e"
+    },
+    {
+      "Artifact": "split_question_type_distribution",
+      "Columns": 4,
+      "File Size (Bytes)": 90,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/split_question_type_distribution.csv",
+      "Rows": 2,
+      "SHA-256": "7b6cce56e8f356ee0a05969d966c961af63c7727261b47a1dcfe67b6c1e77879"
+    },
+    {
+      "Artifact": "splitting_stage_validation",
+      "Columns": 5,
+      "File Size (Bytes)": 208,
+      "Format": "csv",
+      "Path": "results/tables/data_leakage_and_splitting/splitting_stage_validation.csv",
+      "Rows": 3,
+      "SHA-256": "e67afe50305e547590f58d3cbdf553326c713c9bcba820424630f225a172bcdf"
+    }
+  ],
+  "final_cross_partition_audit": {
+    "compared_pairs": 66400,
+    "family_isolation_verified": true,
+    "remaining_flagged_candidates": 0,
+    "scope_statistics": [
+      {
+        "combined_candidates": 0,
+        "compared_pairs": 25600,
+        "containment_candidates": 0,
+        "cosine_candidates": 0,
+        "exact_matches": 0,
+        "expected_pairs": 25600,
+        "max_containment": 0.559848005066498,
+        "max_cosine": 0.633395846791308,
+        "max_jaccard": 0.215788702826734,
+        "mean_cosine": 0.103983654020685,
+        "scope": "TRAIN_VALIDATION",
+        "shared_context_hashes": 0,
+        "shared_family_ids": 0
+      },
+      {
+        "combined_candidates": 0,
+        "compared_pairs": 32640,
+        "containment_candidates": 0,
+        "cosine_candidates": 0,
+        "exact_matches": 0,
+        "expected_pairs": 32640,
+        "max_containment": 0.517875383043922,
+        "max_cosine": 0.52342710291238,
+        "max_jaccard": 0.192749553229512,
+        "mean_cosine": 0.101832974609149,
+        "scope": "TRAIN_TEST",
+        "shared_context_hashes": 0,
+        "shared_family_ids": 0
+      },
+      {
+        "combined_candidates": 0,
+        "compared_pairs": 8160,
+        "containment_candidates": 0,
+        "cosine_candidates": 0,
+        "exact_matches": 0,
+        "expected_pairs": 8160,
+        "max_containment": 0.623740201567749,
+        "max_cosine": 0.553693499553351,
+        "max_jaccard": 0.224084752581467,
+        "mean_cosine": 0.105202121895959,
+        "scope": "VALIDATION_TEST",
+        "shared_context_hashes": 0,
+        "shared_family_ids": 0
+      }
+    ]
+  },
+  "held_out_test_protocol": {
+    "document_count": 102,
+    "membership_preserved": true,
+    "raw_qa_rows": 4182,
+    "role": "HELD_OUT_FINAL_EVALUATION",
+    "screening_columns": [
+      "title",
+      "context"
+    ],
+    "test_annotations_accessed": false,
+    "test_annotations_exported": false,
+    "test_contract_text_allowed_at_inference": true,
+    "test_preparation_status": "DEFERRED_TO_FINAL_EVALUATION",
+    "test_questions_accessed": false,
+    "test_questions_exported": false,
+    "test_results_allowed_for_hyperparameter_tuning": false,
+    "test_results_allowed_for_model_selection": false,
+    "test_results_allowed_for_prompt_optimization": false,
+    "test_results_allowed_for_retrieval_optimization": false
+  },
+  "leakage_comparison": [
+    {
+      "Candidate Rate (%)": 0.012044,
+      "Compared Pairs": 41514,
+      "Development Contracts": 407,
+      "Flagged Candidates": 5,
+      "Official Test Documents": 102,
+      "Stage": "Before Resolution"
+    },
+    {
+      "Candidate Rate (%)": 0.0,
+      "Compared Pairs": 40800,
+      "Development Contracts": 400,
+      "Flagged Candidates": 0,
+      "Official Test Documents": 102,
+      "Stage": "After Resolution"
+    }
+  ],
+  "leakage_resolution": {
+    "eligible_contracts": 400,
+    "excluded_contracts": 7,
+    "excluded_family_count": 5,
+    "excluded_questions": 287,
+    "original_processed_contracts": 407,
+    "policy": "EXCLUDE_ENTIRE_TRAINING_FAMILY_LINKED_TO_TEST",
+    "remaining_flagged_candidates": 0
+  },
+  "manifest_version": "1.0",
+  "notebook": "05_data_leakage_and_splitting.ipynb",
+  "research_limitations": [
+    "Document families represent conservative leakage-control groups.",
+    "Similarity screening does not establish complete semantic independence.",
+    "Potential LLM pretraining contamination has not been assessed.",
+    "Official test annotations remain unaccessed.",
+    "Limited positive support exists in several legal clause categories.",
+    "Raw training file checksums are recorded at final export.",
+    "The manifest does not include its own checksum."
+  ],
+  "research_stage": "Data Leakage Assessment and Splitting",
+  "screening_configuration": {
+    "containment_threshold": 0.8,
+    "cosine_similarity_threshold": 0.7,
+    "hash_algorithm": "sha256",
+    "high_similarity_reference": 0.85,
+    "minimum_shared_shingles": 50,
+    "protocol_sha256": "4c2e1ec8f273cfcf6fd938f9272859b53b639e21652e6278edc58f093c70d222",
+    "screening_rule": "EXACT_MATCH_OR_COSINE_OR_CONTAINMENT",
+    "text_encoding": "utf-8",
+    "tfidf_fit_scope": "PROCESSED_TRAINING_POOL_ONLY",
+    "tfidf_usage": "LEAKAGE_SCREENING_ONLY",
+    "word_shingle_size": 5
+  },
+  "software_versions": {
+    "datasets": "5.2.0",
+    "matplotlib": "3.10.9",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pillow": "12.3.0",
+    "pyarrow": "25.0.1",
+    "python": "3.10.12",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3"
+  },
+  "source_provenance": {
+    "dqa_screening_configuration": {
+      "file_size_bytes": 2546,
+      "path": "reports/data_quality/screening_config.json",
+      "sha256": "a77a03c56031c31da8883d63356df12cd0feae6a49e735452ce34160aaf84d71"
+    },
+    "leakage_screening_protocol": {
+      "file_size_bytes": 8281,
+      "path": "reports/data_leakage_and_splitting/leakage_screening_protocol.json",
+      "sha256": "4c2e1ec8f273cfcf6fd938f9272859b53b639e21652e6278edc58f093c70d222"
+    },
+    "official_test_files": [
+      {
+        "file_size_bytes": 2635045,
+        "path": "data/raw/cuad_qa/default/test/0000.parquet",
+        "sha256": "f5ab125d0b96fa942d6e86b782e01feb5155f28a37684cbf7d1e260656c91130"
+      }
+    ],
+    "preprocessing_manifest": {
+      "file_size_bytes": 13710,
+      "path": "reports/data_preprocessing/preprocessing_manifest.json",
+      "sha256": "8be00a65f1c3242e678707af91486704a029d5c31c8b543f2973276589332453"
+    },
+    "processed_training_files": [
+      {
+        "file_size_bytes": 9643692,
+        "path": "data/processed/train_contracts.parquet",
+        "sha256": "c4ada980ba341f08a72fb1364931b8820a67c613fef3178342e9f9ac09ca8b2b"
+      },
+      {
+        "file_size_bytes": 3218649,
+        "path": "data/processed/train_questions.parquet",
+        "sha256": "13e1e17008705750fd286efd1c506217ee3ffa67a9fdbb49213b5d7436239064"
+      }
+    ],
+    "raw_training_files": [
+      {
+        "file_size_bytes": 4317661,
+        "path": "data/raw/cuad_qa/default/train/0000.parquet",
+        "sha256": "0f0b3c241a3efbf7882465ab456d7bab0eae62d8526b3a52d9f36a4a56f42fa7"
+      },
+      {
+        "file_size_bytes": 4078937,
+        "path": "data/raw/cuad_qa/default/train/0001.parquet",
+        "sha256": "ec9b141749ae186ff10149530b77afe856264ab6c93db0f44c8e6048249e1305"
+      },
+      {
+        "file_size_bytes": 3686491,
+        "path": "data/raw/cuad_qa/default/train/0002.parquet",
+        "sha256": "dd06329e07dcb6202379d624430955ebc9d54ae3fb50af06dcda98d33c42d2be"
+      }
+    ]
+  },
+  "splitting_configuration": {
+    "group_column": "reconstructed_family_id",
+    "method": "GroupShuffleSplit",
+    "official_test_preserved": true,
+    "oversampling": false,
+    "question_level_splitting": false,
+    "random_seed": 42,
+    "target_train_ratio": 0.8,
+    "target_validation_ratio": 0.2,
+    "undersampling": false
+  },
+  "validation_summary": {
+    "dataset_splitting": {
+      "failed_checks": 0,
+      "passed_checks": 44,
+      "status": "PASS",
+      "total_checks": 44
+    },
+    "development_export": {
+      "failed_checks": 0,
+      "passed_checks": 11,
+      "status": "PASS",
+      "total_checks": 11
+    },
+    "final_leakage": {
+      "failed_checks": 0,
+      "passed_checks": 25,
+      "status": "PASS",
+      "total_checks": 25
+    },
+    "research_artifact_export": {
+      "failed_checks": 0,
+      "passed_checks": 10,
+      "status": "PASS",
+      "total_checks": 10
+    },
+    "research_statistics": {
+      "failed_checks": 0,
+      "passed_checks": 10,
+      "status": "PASS",
+      "total_checks": 10
+    },
+    "research_visualization": {
+      "failed_checks": 0,
+      "passed_checks": 7,
+      "status": "PASS",
+      "total_checks": 7
+    }
+  }
+}

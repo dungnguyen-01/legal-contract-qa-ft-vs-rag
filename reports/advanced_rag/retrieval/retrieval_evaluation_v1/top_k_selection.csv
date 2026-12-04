@@ -1,0 +1,6 @@
+partition,stage,k,answerable_questions,unanswerable_excluded,gold_spans,hit_rate,mrr,macro_span_coverage,micro_span_coverage,all_spans_covered_rate,within_tolerance,selected
+train,RERANKED,3,40,20,102,0.45000000,0.35000000,0.37876984,0.30392157,0.32500000,False,False
+train,RERANKED,5,40,20,102,0.45000000,0.35000000,0.41543651,0.40196078,0.35000000,False,False
+train,RERANKED,8,40,20,102,0.55000000,0.36502976,0.50404762,0.50980392,0.45000000,False,False
+train,RERANKED,10,40,20,102,0.60000000,0.37058532,0.54154762,0.52941176,0.47500000,False,False
+train,RERANKED,15,40,20,102,0.72500000,0.38024982,0.68916667,0.68627451,0.62500000,True,True

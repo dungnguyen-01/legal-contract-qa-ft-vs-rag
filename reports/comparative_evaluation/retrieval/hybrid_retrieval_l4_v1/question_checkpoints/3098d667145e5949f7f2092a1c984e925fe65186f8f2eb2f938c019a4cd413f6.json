@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "category": "Document Name",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+    "maximum_reranker_input_tokens": 423,
+    "partition": "test",
+    "question_id": "QUESTION_0db21e0750ea3b3b083915e807544663066ab48f37b685a69c619ce4f920213e",
+    "question_sha256": "b259c912160918901b5cfb9a9a731fe0a9f412ac4e73a2b392733b787a80d1d7",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": 3.4722325515353787
+        },
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": 2.6945004765498637
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": 0.4099666476249695
+        },
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": 0.3787689805030823
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": -7.41015625
+        },
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": -9.1640625
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": 0.03252247488101534
+        },
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": 0.03252247488101534
+        }
+      ]
+    },
+    "reranking_seconds": 0.023728862001007656,
+    "retrieval_seconds": 0.019702448000316508,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "e67f937a09a9e6dec7d4e2b639cfbdbb4ea522f08eb353711c764d22932e5caa"
+}

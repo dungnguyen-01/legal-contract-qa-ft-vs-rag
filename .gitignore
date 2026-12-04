@@ -1,0 +1,19 @@
+venv/
+.venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# Model weights & Datasets lớn
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.zip
+*.tar.gz
+data/
+datasets/
+outputs/
+checkpoints/

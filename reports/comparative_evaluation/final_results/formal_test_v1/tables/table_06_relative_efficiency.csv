@@ -1,0 +1,4 @@
+generation_count_reduction_pct,input_token_reduction_pct,llm_generation_time_reduction_pct,measured_pipeline_speedup,measured_pipeline_time_reduction_pct,method,output_token_reduction_pct,peak_generation_memory_reduction_pct
+0,0,0,1,0,BASELINE,0,0
+0,0,-22.8102266955042,0.814264436201556,-22.8102266955042,FINE_TUNED,40.9498425006058,-5.26540039360801
+44.8529411764706,59.4787517360441,42.8288400042251,1.69401331995945,40.9685869516103,ADVANCED_RAG,31.5241095226557,5.26514739234176

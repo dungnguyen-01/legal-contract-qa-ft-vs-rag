@@ -1,0 +1,28 @@
+{
+  "payload": {
+    "experiment_id": "3332f44179b4f76766c9d8e76fee2a265359405a33dfeff4b4a915a2b9601375",
+    "raw_response_record": {
+      "finish_reason": "EOS",
+      "raw_response": "{\"answers\": [\"EXCEPT IN CONNECTION WITH A BREACH BY EITHER PARTY OF SECTION 8, EACH PARTY'S LIABILITY FOR DAMAGES HEREUNDER (OTHER THAN IN RESPECT OF ANY CLAIM FOR MONIES DUE) SHALL NOT EXCEED £200,000.\"]}",
+      "window_id": "RAG:QUESTION_98da704900f5fa109762311069abc65cafb3fded23e15c443342f48a2dc10794:0000"
+    },
+    "runtime_error": null,
+    "runtime_record": {
+      "generated_tokens": 58,
+      "generation_time_seconds": 4.134564413000135,
+      "input_tokens": 5124,
+      "peak_gpu_memory_gib": 8.6367826461792,
+      "window_id": "RAG:QUESTION_98da704900f5fa109762311069abc65cafb3fded23e15c443342f48a2dc10794:0000"
+    },
+    "specification": {
+      "context_sha256": "01da69ecc15026cd652457462335095070d63a42599f5f354e00f8b9e23804e9",
+      "contract_id": "CONTRACT_17f0b67c57a587044cc00aa7b9dfc258cd199f809b8fa5c19acddceb873b8517",
+      "expected_input_tokens": 5124,
+      "partition": "validation",
+      "prompt_sha256": "01b8d14ff88922ba0e15f19e2de960118fd9ff659d3bcb858828e615f8d50df4",
+      "question_id": "QUESTION_98da704900f5fa109762311069abc65cafb3fded23e15c443342f48a2dc10794",
+      "window_id": "RAG:QUESTION_98da704900f5fa109762311069abc65cafb3fded23e15c443342f48a2dc10794:0000"
+    }
+  },
+  "sha256": "e130556cc435b721b6ed6165e7371c3e0cf062138b698289906deb6102d9f5bd"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "ADVANCED_RAG": 0.678504810581758,
+    "BASELINE": 0.648000724899857,
+    "FINE_TUNED": 0.794643016281778,
+    "metric": "macro_question_token_f1"
+  },
+  {
+    "ADVANCED_RAG": 0.478106103084578,
+    "BASELINE": 0.476406937864687,
+    "FINE_TUNED": 0.723515785219476,
+    "metric": "answerable_only_token_f1"
+  },
+  {
+    "ADVANCED_RAG": 0.76303317535545,
+    "BASELINE": 0.720379146919431,
+    "FINE_TUNED": 0.824644549763033,
+    "metric": "unanswerable_only_token_f1"
+  },
+  {
+    "ADVANCED_RAG": 0.593333333333333,
+    "BASELINE": 0.55,
+    "FINE_TUNED": 0.71,
+    "metric": "normalized_exact_match"
+  },
+  {
+    "ADVANCED_RAG": 0.680471161420943,
+    "BASELINE": 0.644424308779602,
+    "FINE_TUNED": 0.797448733407706,
+    "metric": "macro_token_precision"
+  },
+  {
+    "ADVANCED_RAG": 0.715665462981374,
+    "BASELINE": 0.703006905612019,
+    "FINE_TUNED": 0.817997055623448,
+    "metric": "macro_token_recall"
+  },
+  {
+    "ADVANCED_RAG": 0.359584295612009,
+    "BASELINE": 0.33969465648855,
+    "FINE_TUNED": 0.526376001016906,
+    "metric": "micro_token_f1"
+  },
+  {
+    "ADVANCED_RAG": 0.670746031746032,
+    "BASELINE": 0.637089947089947,
+    "FINE_TUNED": 0.793853386265151,
+    "metric": "macro_jaccard_span_f1"
+  },
+  {
+    "ADVANCED_RAG": 0.783333333333333,
+    "BASELINE": 0.753333333333333,
+    "FINE_TUNED": 0.85,
+    "metric": "answerability_accuracy"
+  },
+  {
+    "ADVANCED_RAG": 0.797246924756377,
+    "BASELINE": 0.775919910538367,
+    "FINE_TUNED": 0.867378454656798,
+    "metric": "balanced_answerability_accuracy"
+  },
+  {
+    "ADVANCED_RAG": 0.706395246618698,
+    "BASELINE": 0.657832164524061,
+    "FINE_TUNED": 0.805131044104521,
+    "metric": "grounded_only_macro_f1"
+  },
+  {
+    "ADVANCED_RAG": 0.512345679012346,
+    "BASELINE": 0.641434262948207,
+    "FINE_TUNED": 0.955719557195572,
+    "metric": "grounding_rate"
+  },
+  {
+    "ADVANCED_RAG": 0.956666666666667,
+    "BASELINE": 0.963235294117647,
+    "FINE_TUNED": 0.988970588235294,
+    "metric": "json_format_compliance"
+  },
+  {
+    "ADVANCED_RAG": 0.956666666666667,
+    "BASELINE": 0.936666666666667,
+    "FINE_TUNED": 0.98,
+    "metric": "prediction_completion_rate"
+  }
+]

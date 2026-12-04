@@ -1,0 +1,368 @@
+{
+    "manifest_version": 1,
+    "notebook": "04_data_preprocessing.ipynb",
+    "dataset": "CUAD-QA",
+    "source_partition": "train",
+    "source_dataset": {
+        "fingerprint": "9e35ec8a8ca351ad",
+        "original_qa_records": 22450,
+        "original_document_entries": 408,
+        "training_files": [
+            {
+                "path": "data/raw/cuad_qa/default/train/0000.parquet",
+                "file_size_bytes": 4317661,
+                "sha256": "0f0b3c241a3efbf7882465ab456d7bab0eae62d8526b3a52d9f36a4a56f42fa7"
+            },
+            {
+                "path": "data/raw/cuad_qa/default/train/0001.parquet",
+                "file_size_bytes": 4078937,
+                "sha256": "ec9b141749ae186ff10149530b77afe856264ab6c93db0f44c8e6048249e1305"
+            },
+            {
+                "path": "data/raw/cuad_qa/default/train/0002.parquet",
+                "file_size_bytes": 3686491,
+                "sha256": "dd06329e07dcb6202379d624430955ebc9d54ae3fb50af06dcda98d33c42d2be"
+            }
+        ]
+    },
+    "preprocessing_policies": {
+        "exact_duplicate_contracts": "RETAIN_CANONICAL_DOCUMENT",
+        "near_duplicate_contracts": "GROUP_TOGETHER_FOR_SPLIT",
+        "overlapping_answer_spans": "PRESERVE_SOURCE_SPANS",
+        "text_and_unicode": "PRESERVE_ORIGINAL_TEXT",
+        "answer_aggregation": "CONTRACT_QUESTION_LEVEL",
+        "unanswerable_representation": "EMPTY_ANSWER_LIST",
+        "offset_convention": "INCLUSIVE_START_EXCLUSIVE_END",
+        "hash_algorithm": "sha256",
+        "text_encoding": "utf-8"
+    },
+    "final_metrics": {
+        "Document Entries": 407,
+        "Unique Content Hashes": 407,
+        "QA Records": 22404,
+        "Annotated Answer Spans": 11166,
+        "Unique Answer Evidence": 11166,
+        "Contract-question Groups": 16687,
+        "Answerable Question Groups": 5449,
+        "Unanswerable Question Groups": 11238,
+        "Document Families": 393
+    },
+    "question_type_distribution": {
+        "UNANSWERABLE": 11238,
+        "SINGLE_SPAN": 3328,
+        "MULTIPLE_SPAN": 2121
+    },
+    "preservation": {
+        "unique_answer_evidence_pct": 100.0,
+        "lost_unique_answer_evidence": 0,
+        "new_unique_answer_evidence": 0,
+        "context_repetition_reduction_pct": 98.48
+    },
+    "validation": {
+        "collected_validation_metrics": 107,
+        "passed_collected_metrics": 107,
+        "final_validation_metrics": 14,
+        "passed_final_metrics": 14,
+        "ready_for_export": true
+    },
+    "software_versions": {
+        "python": "3.10.12",
+        "pandas": "2.3.3",
+        "numpy": "2.2.6",
+        "pyarrow": "25.0.1",
+        "datasets": "5.2.0"
+    },
+    "export_configuration": {
+        "dataset_format": "parquet",
+        "parquet_compression": "snappy",
+        "csv_encoding": "utf-8",
+        "file_checksum_algorithm": "sha256"
+    },
+    "research_scope": {
+        "held_out_test_inspected_in_this_notebook": false,
+        "cross_partition_leakage_validated": false,
+        "train_validation_split_performed": false,
+        "model_specific_preprocessing_performed": false
+    },
+    "exported_artifacts": [
+        {
+            "path": "data/processed/train_contracts.parquet",
+            "format": "parquet",
+            "rows": 407,
+            "columns": 9,
+            "file_size_bytes": 9643692,
+            "sha256": "c4ada980ba341f08a72fb1364931b8820a67c613fef3178342e9f9ac09ca8b2b",
+            "status": "PASS"
+        },
+        {
+            "path": "data/processed/train_questions.parquet",
+            "format": "parquet",
+            "rows": 16687,
+            "columns": 15,
+            "file_size_bytes": 3218649,
+            "sha256": "13e1e17008705750fd286efd1c506217ee3ffa67a9fdbb49213b5d7436239064",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/identifier_validation.csv",
+            "format": "csv",
+            "rows": 5,
+            "columns": 6,
+            "file_size_bytes": 302,
+            "sha256": "8ce01c238f547b7e64bbdc8d01fca73317c79b3d2f619caac44ede46674d0daf",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/family_assignment_validation.csv",
+            "format": "csv",
+            "rows": 6,
+            "columns": 7,
+            "file_size_bytes": 387,
+            "sha256": "3b06d78c53f8d35a5db8c129aad552d6919e4a19fd79f74aea904b7b7f2e25a1",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/document_level_validation.csv",
+            "format": "csv",
+            "rows": 9,
+            "columns": 5,
+            "file_size_bytes": 348,
+            "sha256": "019e600a1428337faf1aabc88d97dcb16d182367913960a87bec6ce4d169e9d1",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/span_representation_validation.csv",
+            "format": "csv",
+            "rows": 9,
+            "columns": 5,
+            "file_size_bytes": 393,
+            "sha256": "0307fdf3ed179493529c5fd87d56434f88eead59c3d56b9ccc52622a3cfc6528",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/aggregation_validation.csv",
+            "format": "csv",
+            "rows": 17,
+            "columns": 5,
+            "file_size_bytes": 703,
+            "sha256": "264773c60117c34361d582c39dd6f0dbac6eba4b8faff9140d6ae20dc02507db",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/question_level_validation.csv",
+            "format": "csv",
+            "rows": 18,
+            "columns": 5,
+            "file_size_bytes": 694,
+            "sha256": "6bb3d1dbdf689b15ade700220727d4f68416802b126de7fddf96a12eef784c9f",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/processed_integrity_validation.csv",
+            "format": "csv",
+            "rows": 22,
+            "columns": 5,
+            "file_size_bytes": 874,
+            "sha256": "e1498cf9090c7dc75b3af9b9252cf06deb3db107b285f2e8f0d81b551a6a839a",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/source_preservation_validation.csv",
+            "format": "csv",
+            "rows": 21,
+            "columns": 5,
+            "file_size_bytes": 973,
+            "sha256": "ffce6cad494a709b2c01821953bded4c935e5e03b443dc7b50f4e80170883326",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/preprocessing_stage_validation.csv",
+            "format": "csv",
+            "rows": 8,
+            "columns": 5,
+            "file_size_bytes": 445,
+            "sha256": "ee9e2329fc693c9ee9d097cbdec94b234116babe26791162c17c3c5b6fad276a",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/preprocessing_impact.csv",
+            "format": "csv",
+            "rows": 9,
+            "columns": 8,
+            "file_size_bytes": 560,
+            "sha256": "92868a75504e8b86ae92831cf110a1a5e8fcc5aabfb298e886cee1ffd45d8171",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/final_question_type_distribution.csv",
+            "format": "csv",
+            "rows": 3,
+            "columns": 3,
+            "file_size_bytes": 117,
+            "sha256": "f52443ad70e2ce9dc279bdfaecfa93ff4239c9a16d09a6ce15e20bfc8a24f3c8",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/preprocessing_efficiency.csv",
+            "format": "csv",
+            "rows": 4,
+            "columns": 6,
+            "file_size_bytes": 351,
+            "sha256": "fdde5d2b91801c8577eba6ebd2889c103fd44bb54e52d5bc5135a707214d687c",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/final_dataset_statistics.csv",
+            "format": "csv",
+            "rows": 21,
+            "columns": 3,
+            "file_size_bytes": 848,
+            "sha256": "e9f822eb37417241e9726a3277ffe88d29fca04c40de5b777cd74cef32077290",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/data_preservation_summary.csv",
+            "format": "csv",
+            "rows": 4,
+            "columns": 4,
+            "file_size_bytes": 234,
+            "sha256": "8bcdc8ec7184284510268858e4062253e5041dae7809096f3dbb6cbfd2b95491",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/final_preprocessing_validation.csv",
+            "format": "csv",
+            "rows": 14,
+            "columns": 5,
+            "file_size_bytes": 593,
+            "sha256": "5457c17f989626b214ebfa0b4bc2c9c7542e9ce5eedaad6f56f99f9da525c9d7",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/final_dataset_readiness.csv",
+            "format": "csv",
+            "rows": 2,
+            "columns": 5,
+            "file_size_bytes": 157,
+            "sha256": "2c1af4fdea5851e65808b5715c2781bc188dd699e73146ff264070ca58fa17a9",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/document_length_statistics.csv",
+            "format": "csv",
+            "rows": 11,
+            "columns": 3,
+            "file_size_bytes": 259,
+            "sha256": "8f577aa87ffd07747aa428399ce547707ca5864c84b86ec47b2a7efa0da2cd79",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/context_storage_summary.csv",
+            "format": "csv",
+            "rows": 2,
+            "columns": 3,
+            "file_size_bytes": 141,
+            "sha256": "2a960a95c64a22998dc9deb8bfcd7c50a346daacef422bd3671b6af1cb8b6318",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/question_category_summary.csv",
+            "format": "csv",
+            "rows": 41,
+            "columns": 7,
+            "file_size_bytes": 1996,
+            "sha256": "d5a564feccfc3f075ce704c66deea8466ff258b10ad0e1cc2784397935b29f85",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/answer_count_distribution.csv",
+            "format": "csv",
+            "rows": 24,
+            "columns": 3,
+            "file_size_bytes": 306,
+            "sha256": "2bbe98cd412534b04ff99a5e8b3784b3817b42f48d995dae216ca7d6d80d426f",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/answerable_span_statistics.csv",
+            "format": "csv",
+            "rows": 11,
+            "columns": 2,
+            "file_size_bytes": 129,
+            "sha256": "12bb11cbe30db7bd42fdad9c0751eeb8ead54d3a0747c1bd7fe86fcd10e5c6ea",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/source_accounting.csv",
+            "format": "csv",
+            "rows": 3,
+            "columns": 3,
+            "file_size_bytes": 106,
+            "sha256": "b299afbf3f55d5d29b17012442b8c83b21d082635e45ee9c1baa2cc10e07ea63",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/question_id_mapping.csv",
+            "format": "csv",
+            "rows": 16687,
+            "columns": 5,
+            "file_size_bytes": 8441648,
+            "sha256": "0bf2a9516086810279c72eadd1f59cd94f84c5e59830f53e6464db6c02f87d02",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/excluded_source_records.csv",
+            "format": "csv",
+            "rows": 46,
+            "columns": 7,
+            "file_size_bytes": 25802,
+            "sha256": "4f675a333f503876965613bb8f5d8c0f7f8418febaca3983a2cd25df47cc4892",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/document_id_mapping.csv",
+            "format": "csv",
+            "rows": 408,
+            "columns": 5,
+            "file_size_bytes": 119125,
+            "sha256": "3d67b8b3ac3184d70398f55af82e5a091b63a486e56153c693382400880d7a99",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/contract_schema.csv",
+            "format": "csv",
+            "rows": 9,
+            "columns": 3,
+            "file_size_bytes": 259,
+            "sha256": "90290ef0d94f1fc023874bc1a9d9f6f7569548861894037d505c340c412da654",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/question_schema.csv",
+            "format": "csv",
+            "rows": 15,
+            "columns": 3,
+            "file_size_bytes": 636,
+            "sha256": "69883878d0c16c453f2424dcc86bab4f3ac2f347aa1dd810d95a996e5d262d81",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/arrow_table_validation.csv",
+            "format": "csv",
+            "rows": 2,
+            "columns": 5,
+            "file_size_bytes": 111,
+            "sha256": "ead83235729255792f23033e16a9b56f17a06eb55764fc01d67dd8348bf79cf3",
+            "status": "PASS"
+        },
+        {
+            "path": "results/tables/data_preprocessing/export_integrity_verification.csv",
+            "format": "csv",
+            "rows": 30,
+            "columns": 7,
+            "file_size_bytes": 4410,
+            "sha256": "5e82449d9fbb052e45c297fe6daf93e28de3e0340d3180c5d99ae349183648d7",
+            "status": "PASS"
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "diagnostic_outcome": "ANSWER_ON_UNANSWERABLE_QUESTION",
+    "method": "ADVANCED_RAG",
+    "percentage_of_method": 14.333333333333334,
+    "questions": 43
+  },
+  {
+    "diagnostic_outcome": "EXACT_MATCH",
+    "method": "ADVANCED_RAG",
+    "percentage_of_method": 59.333333333333336,
+    "questions": 178
+  },
+  {
+    "diagnostic_outcome": "INCOMPLETE_WITH_TOKEN_LIMIT",
+    "method": "ADVANCED_RAG",
+    "percentage_of_method": 4.333333333333334,
+    "questions": 13
+  },
+  {
+    "diagnostic_outcome": "MISSED_ANSWERABLE_QUESTION",
+    "method": "ADVANCED_RAG",
+    "percentage_of_method": 3.0,
+    "questions": 9
+  },
+  {
+    "diagnostic_outcome": "PARTIAL_OVERLAP_EXTRACTION",
+    "method": "ADVANCED_RAG",
+    "percentage_of_method": 18.333333333333332,
+    "questions": 55
+  },
+  {
+    "diagnostic_outcome": "ZERO_OVERLAP_EXTRACTION",
+    "method": "ADVANCED_RAG",
+    "percentage_of_method": 0.666666666666667,
+    "questions": 2
+  },
+  {
+    "diagnostic_outcome": "ANSWER_ON_UNANSWERABLE_QUESTION",
+    "method": "BASELINE",
+    "percentage_of_method": 15.666666666666668,
+    "questions": 47
+  },
+  {
+    "diagnostic_outcome": "EXACT_MATCH",
+    "method": "BASELINE",
+    "percentage_of_method": 55.00000000000001,
+    "questions": 165
+  },
+  {
+    "diagnostic_outcome": "INCOMPLETE_WITH_TOKEN_LIMIT",
+    "method": "BASELINE",
+    "percentage_of_method": 6.333333333333334,
+    "questions": 19
+  },
+  {
+    "diagnostic_outcome": "MISSED_ANSWERABLE_QUESTION",
+    "method": "BASELINE",
+    "percentage_of_method": 2.666666666666667,
+    "questions": 8
+  },
+  {
+    "diagnostic_outcome": "PARTIAL_OVERLAP_EXTRACTION",
+    "method": "BASELINE",
+    "percentage_of_method": 20.0,
+    "questions": 60
+  },
+  {
+    "diagnostic_outcome": "ZERO_OVERLAP_EXTRACTION",
+    "method": "BASELINE",
+    "percentage_of_method": 0.333333333333333,
+    "questions": 1
+  },
+  {
+    "diagnostic_outcome": "ANSWER_ON_UNANSWERABLE_QUESTION",
+    "method": "FINE_TUNED",
+    "percentage_of_method": 11.666666666666666,
+    "questions": 35
+  },
+  {
+    "diagnostic_outcome": "EXACT_MATCH",
+    "method": "FINE_TUNED",
+    "percentage_of_method": 71.0,
+    "questions": 213
+  },
+  {
+    "diagnostic_outcome": "INCOMPLETE_WITH_TOKEN_LIMIT",
+    "method": "FINE_TUNED",
+    "percentage_of_method": 2.0,
+    "questions": 6
+  },
+  {
+    "diagnostic_outcome": "MISSED_ANSWERABLE_QUESTION",
+    "method": "FINE_TUNED",
+    "percentage_of_method": 1.333333333333334,
+    "questions": 4
+  },
+  {
+    "diagnostic_outcome": "PARTIAL_OVERLAP_EXTRACTION",
+    "method": "FINE_TUNED",
+    "percentage_of_method": 14.000000000000002,
+    "questions": 42
+  }
+]

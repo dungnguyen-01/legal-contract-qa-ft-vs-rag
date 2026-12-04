@@ -1,0 +1,3 @@
+method,gpu_name,model_precision,expected_windows,measured_windows,measurement_coverage,total_input_tokens,total_generated_tokens,total_generation_seconds,mean_generation_latency_seconds,median_generation_latency_seconds,p95_generation_latency_seconds,peak_gpu_memory_gib,gpu_memory_measurements,generation_throughput,training_time_seconds,retrieval_time_seconds
+BASELINE,NVIDIA L4,float16,56,56,1.0,316960,3598,283.23651325599894,5.05779487957141,2.2939370214999144,19.559526710250793,16.730335235595703,56,12.703164428337681,,
+FINE_TUNED,NVIDIA L4,float16,56,56,1.0,316960,2368,369.6454748670112,6.600812051196629,3.6711424394998176,21.20215999825041,17.216968536376953,56,6.406138208108579,9894.635367941,

@@ -1,0 +1,67 @@
+{
+  "payload": {
+    "category": "Price Restrictions",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1",
+    "maximum_reranker_input_tokens": 380,
+    "partition": "test",
+    "question_id": "QUESTION_2a9b2aca1eef7164c54aef8a22819909bf9ab9dfdb46b87f43bbd050d9735ada",
+    "question_sha256": "abe17678481514201c4a0674912d5cfc1b37aad82eb0b8e2fea33a023a1d1aee",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 972,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1:0000",
+          "chunk_tokens": 338,
+          "contract_id": "CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1",
+          "rank": 1,
+          "score": 1.3861045309040352
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 972,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1:0000",
+          "chunk_tokens": 338,
+          "contract_id": "CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1",
+          "rank": 1,
+          "score": 0.3853738307952881
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 972,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1:0000",
+          "chunk_tokens": 338,
+          "contract_id": "CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1",
+          "rank": 1,
+          "score": -7.08984375
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 972,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1:0000",
+          "chunk_tokens": 338,
+          "contract_id": "CONTRACT_2366edd6ce385cadd88fc3a2bbd17a62775bb54e479b8452c0e2491ada6021e1",
+          "rank": 1,
+          "score": 0.03278688524590164
+        }
+      ]
+    },
+    "reranking_seconds": 0.01877483799944457,
+    "retrieval_seconds": 0.018136464999770396,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "12a384a18ba9cf4d9d068814f57abf424b6544c4a1c4f3d2a9e6e88017d2799b"
+}

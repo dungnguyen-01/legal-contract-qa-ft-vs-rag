@@ -1,0 +1,103 @@
+{
+  "payload": {
+    "category": "Minimum Commitment",
+    "config_sha256": "9180c03a176ab30c07c503510d85f9f6941a120c709391fa344cb41a0c848080",
+    "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+    "maximum_reranker_input_tokens": 450,
+    "partition": "test",
+    "question_id": "QUESTION_f1c4241b6f387fab102f5f400f43e136113facda46dbe5473f0f779da80b3186",
+    "question_sha256": "4d0e04784819c967da2d2e78cde931f32b359f8936ff4e7d4f032b6bbe04d15f",
+    "rankings": {
+      "BM25": [
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": 6.086045621997686
+        },
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": 3.602411886537669
+        }
+      ],
+      "DENSE": [
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": 0.4301459789276123
+        },
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": 0.4104642868041992
+        }
+      ],
+      "RERANKED": [
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": -7.6640625
+        },
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": -7.84375
+        }
+      ],
+      "RRF": [
+        {
+          "char_end": 1803,
+          "char_start": 0,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0000",
+          "chunk_tokens": 384,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 1,
+          "score": 0.03252247488101534
+        },
+        {
+          "char_end": 2106,
+          "char_start": 1349,
+          "chunk_id": "test:CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36:0001",
+          "chunk_tokens": 169,
+          "contract_id": "CONTRACT_953a9b9f91d2ad75c73ba38ab811823b7707bc60c6600e4ed8b2aa8b27949a36",
+          "rank": 2,
+          "score": 0.03252247488101534
+        }
+      ]
+    },
+    "reranking_seconds": 0.02611597699979029,
+    "retrieval_seconds": 0.020685166999101057,
+    "runtime_environment": {
+      "cuda": "13.0",
+      "gpu": "NVIDIA L4",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    }
+  },
+  "sha256": "381cebc22e425cafd38cb51b5f531fb5cbc0e5ba64591153224f59ee7e15b258"
+}

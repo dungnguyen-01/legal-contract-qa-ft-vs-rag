@@ -1,0 +1,21 @@
+{
+  "evaluation_cells_zero_based": {
+    "50": "EVALUATION_PROTOCOL_VERSION EVALUATION_UNIT JACCARD_MATCH_THRESHOLD EVALUATION_METHODS PRIMARY_EVALUATION_METRIC",
+    "52": "ANSWER_MATCHING_VERSION normalize_evaluation_answer prepare_evaluation_answers optimal_positive_pairs match_evaluation_spans encode_matching_json",
+    "54": "QUESTION_METRICS_VERSION calculate_prf score_answer_lists evaluate_question_prediction",
+    "56": "DATASET_METRICS_VERSION safe_evaluation_ratio mean_evaluation_metric summarize_evaluation_records build_answerability_confusion summarize_evaluation_errors summarize_generation_efficiency evaluate_prediction_dataset"
+  },
+  "files": {
+    "__init__.py": "428b347b024c298d0f2cc31e67bed1e86a2856287d33ad6b1e3c830bc7ed9591",
+    "evaluation.py": "c4b2625966d4b0c7f8b1e2233b637e165d410ea1f6474e572ebe3701f8322f70",
+    "prediction_processing.py": "cbf79d3bc82280524a0246ea39f883cae956fb8bb61975d26ed8698fcf890ac6"
+  },
+  "prediction_cells_zero_based": {
+    "40": "get_baseline_window_payload",
+    "42": "PREDICTION_SCHEMA_VERSION VALID_PREDICTION_STATUSES PREDICTION_STATUSES GENERATION_FINISH_REASONS WINDOW_PREDICTION_FIELDS reject_duplicate_json_keys reject_nonstandard_json_constant build_parsing_result parse_model_response",
+    "44": "EVIDENCE_GROUNDING_VERSION GROUNDING_STATUSES find_exact_evidence_occurrences ground_parsed_response ground_window_prediction",
+    "46": "PREDICTION_AGGREGATION_VERSION AGGREGATION_STATUSES COMPLETE_AGGREGATION_STATUSES aggregate_question_predictions aggregate_baseline_question",
+    "48": "PREDICTION_FRAMEWORK_VERSION RAW_WINDOW_RESPONSE_FIELDS process_baseline_question_predictions"
+  },
+  "source_sha256": "6c61b35539afa9cd333d1d739332e73660fe26decc95595e81c7e3efa9bfb96e"
+}
