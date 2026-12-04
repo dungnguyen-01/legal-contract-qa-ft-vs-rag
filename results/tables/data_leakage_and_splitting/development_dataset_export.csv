@@ -1,0 +1,5 @@
+Dataset,Path,Rows,Columns,File Size (Bytes),File Size (MB),Schema Matches,Dimensions Match,Lossless Round-trip,SHA-256,Export Action,Status
+train_contracts,data/splits/train/contracts.parquet,320,10,7669050,7.314,True,True,True,be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0,NEWLY_EXPORTED,PASS
+train_questions,data/splits/train/questions.parquet,13120,16,2561739,2.443,True,True,True,02c6b51f18ea6605e5e8a408f2c27c1ca202bfcd9cc044c7d57e23d07e15a000,NEWLY_EXPORTED,PASS
+validation_contracts,data/splits/validation/contracts.parquet,80,10,1777423,1.695,True,True,True,884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1,NEWLY_EXPORTED,PASS
+validation_questions,data/splits/validation/questions.parquet,3280,16,658038,0.628,True,True,True,fe7e18492eba79bd31baa5331a7c6d86942f7be4c9ae384c9f097acf5e0409cd,NEWLY_EXPORTED,PASS

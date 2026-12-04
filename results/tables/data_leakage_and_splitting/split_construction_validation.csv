@@ -1,0 +1,23 @@
+Validation Check,Passed,Status
+train: Contract membership,True,PASS
+train: Question referential integrity,True,PASS
+train: Cross-dataset metadata consistency,True,PASS
+train: Reconstructed family membership,True,PASS
+train: Complete legal clause coverage,True,PASS
+train: Arrow schema preservation,True,PASS
+validation: Contract membership,True,PASS
+validation: Question referential integrity,True,PASS
+validation: Cross-dataset metadata consistency,True,PASS
+validation: Reconstructed family membership,True,PASS
+validation: Complete legal clause coverage,True,PASS
+validation: Arrow schema preservation,True,PASS
+Lossless contract partitioning,True,PASS
+Lossless question and annotation partitioning,True,PASS
+No contract overlap,True,PASS
+No question overlap,True,PASS
+No reconstructed family overlap,True,PASS
+Complete experimental family coverage,True,PASS
+Excluded contract isolation,True,PASS
+Official test isolation,True,PASS
+Complete experimental data accounting,True,PASS
+Expected experimental dataset dimensions,True,PASS

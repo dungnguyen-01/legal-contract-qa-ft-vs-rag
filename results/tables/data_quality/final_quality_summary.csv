@@ -1,0 +1,15 @@
+Check ID,Quality Check,Issues,Unit,Status
+DQ-01,Missing Values,0,Missing fields,PASS
+DQ-02,Invalid Contexts,0,Records,PASS
+DQ-03,Invalid Questions,0,Question field issues,PASS
+DQ-04,Additional Duplicate IDs,0,Additional IDs,PASS
+DQ-05,Additional Duplicate QA Records,0,Additional QA records,PASS
+DQ-06,Invalid Answer Structures,0,Records,PASS
+DQ-07,Invalid Answer Spans,0,Answer spans,PASS
+DQ-08a,Exact Duplicate Answer Spans,0,Span pairs,NO FLAGS DETECTED
+DQ-08b,Nested Answer Spans,265,Span pairs,REVIEW REQUIRED
+DQ-08c,Partially Overlapping Answer Spans,15,Span pairs,REVIEW REQUIRED
+DQ-09a,Title-Context Inconsistencies,0,Title groups,NO FLAGS DETECTED
+DQ-09b,Exact Duplicate Contracts,1,Content groups,REVIEW REQUIRED
+DQ-10,Near-duplicate Contract Candidates,5,Document pairs,REVIEW REQUIRED
+DQ-11,Text Quality Flags,1767,Flag entries,REVIEW REQUIRED

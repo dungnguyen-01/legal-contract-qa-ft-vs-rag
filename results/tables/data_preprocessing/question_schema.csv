@@ -1,0 +1,16 @@
+Field,Data Type,Nullable
+question_id,string,False
+contract_id,string,False
+document_family_id,string,False
+title,string,False
+context_hash,string,False
+category,string,False
+question,string,False
+answers,"list<item: struct<text: string not null, start: int64 not null, end: int64 not null>>",False
+answer_count,int64,False
+has_answer,bool,False
+question_type,string,False
+source_record_ids,list<item: string>,False
+source_row_indices,list<item: int64>,False
+source_record_count,int64,False
+answer_sources,"list<item: struct<source_record_id: string not null, source_row_index: int64 not null, source_span_index: int64 not null>>",False
