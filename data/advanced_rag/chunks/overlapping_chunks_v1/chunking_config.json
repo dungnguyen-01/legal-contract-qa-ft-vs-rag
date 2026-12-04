@@ -1,0 +1,18 @@
+{
+  "chunk_overlap": 96,
+  "chunk_size": 384,
+  "chunk_stride": 288,
+  "gold_annotations_used": false,
+  "official_test_accessed": false,
+  "partitions": [
+    "train",
+    "validation"
+  ],
+  "preserve_character_offsets": true,
+  "preserve_original_text": true,
+  "rag_config_sha256": "ba7539444df8a12c1674073c6b986f40cd7d8b1f978053715913d21093a390b4",
+  "strategy": "TOKEN_BASED_OVERLAPPING",
+  "tokenizer_path": "data/instruction_fine_tuning/tokenized/balanced_sft_v1/tokenizer/tokenizer.json",
+  "tokenizer_sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+  "version": "1.0.0"
+}

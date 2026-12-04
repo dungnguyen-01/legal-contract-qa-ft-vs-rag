@@ -1,0 +1,39 @@
+{
+  "artifacts": {
+    "train": {
+      "artifact_path": "data/advanced_rag/chunks/overlapping_chunks_v1/train_chunks.parquet",
+      "artifact_sha256": "697bc7dea27c304965cf1dbd888a31451933614e934e21c40eee3c6872546895",
+      "chunks": 12864,
+      "config_sha256": "1693880cfcc8d7eb1c20b37834e8bdb117fa3fe1577a9e0355c6f6e9a4221337",
+      "contracts": 320,
+      "gold_annotations_used": false,
+      "official_test_accessed": false,
+      "partition": "train",
+      "source_sha256": "be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0",
+      "tokenizers_version": "0.23.3"
+    },
+    "validation": {
+      "artifact_path": "data/advanced_rag/chunks/overlapping_chunks_v1/validation_chunks.parquet",
+      "artifact_sha256": "ba144b7ceec810ce87d7abd966cc78f40ad7a3a39dee02e4d335e5af07383409",
+      "chunks": 2943,
+      "config_sha256": "1693880cfcc8d7eb1c20b37834e8bdb117fa3fe1577a9e0355c6f6e9a4221337",
+      "contracts": 80,
+      "gold_annotations_used": false,
+      "official_test_accessed": false,
+      "partition": "validation",
+      "source_sha256": "884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1",
+      "tokenizers_version": "0.23.3"
+    }
+  },
+  "chunk_overlap": 96,
+  "chunk_size": 384,
+  "chunk_stride": 288,
+  "complete_document_coverage": true,
+  "configuration_sha256": "1693880cfcc8d7eb1c20b37834e8bdb117fa3fe1577a9e0355c6f6e9a4221337",
+  "gold_annotations_used": false,
+  "official_test_accessed": false,
+  "partition_isolation_verified": true,
+  "total_chunks": 15807,
+  "total_contracts": 400,
+  "version": "1.0.0"
+}

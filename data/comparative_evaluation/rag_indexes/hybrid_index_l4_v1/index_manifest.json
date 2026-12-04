@@ -1,0 +1,66 @@
+{
+  "artifacts": {
+    "test": {
+      "checkpoint_blocks": 14,
+      "checkpoint_marker_hashes": {
+        "block_000000.json": "9589b1d40db23e4ff783d8cc8379ac88e4e329001af31f42e28c588539d70ec8",
+        "block_000256.json": "a1d3e101aa93809be2b530840dfd4584a7234136e42245faf7499d3ecac2de94",
+        "block_000512.json": "3fd3f6ca49d286c9344b3805dc8a57a7514bc02e769ce2f4b9df839f9fe04693",
+        "block_000768.json": "bbfad6022e740ca75896e80eb640f472551e7d45d83d21763fa85e5f9749ea3b",
+        "block_001024.json": "c900d6fccec128c769e7331ff35b1e60cc9580987496b7338368e9bcff2bd878",
+        "block_001280.json": "259962e029d17532ca53972bde79bcdddcd94a36961a80b49ba4e66c6db92f7f",
+        "block_001536.json": "d4f84782f262ce97bfc2729565b0ef62be1501bc02bd8aa437c3229112ae117e",
+        "block_001792.json": "9da808059bf47beb035a26e2f20bdb5431108f9a883f74eb459c25b8d4518833",
+        "block_002048.json": "0e651c8d68c0b7c7eb70ef0756f19f7b9298be25174cb74630eb2040a820f843",
+        "block_002304.json": "35394c1e502b04f399e638e9cabff8f0d5aadbfe82de4b4f2a278221382a01e7",
+        "block_002560.json": "e1ccac184712c99137e0dd1082004532205b99f1422499cb787a16559042dcb8",
+        "block_002816.json": "94f8e4fd8f8f74f1d1ff8ec2df476f90854cc8f259c8aeab85a4512eae3bcf19",
+        "block_003072.json": "8f73fd50d94a715a00f15f42b3fa891770a7b6cba3aa12e39ccd7ef17d7d4643",
+        "block_003328.json": "c61ad9c97075e0420b195161d289e9a98b3c703686fe20e98beaf0d3e2dc7a62"
+      },
+      "contracts": 99,
+      "dense_path": "data/comparative_evaluation/rag_embeddings/bge_m3_l4_v1/test_embeddings.npz",
+      "dense_sha256": "67189965d53cb23bb0438a39637939c1ec6d02fee43a90412ff93755ea95617b",
+      "embedding_seconds": 28.27200272299342,
+      "embedding_shape": [
+        3374,
+        1024
+      ],
+      "identity": {
+        "chunks": 3374,
+        "config_sha256": "ae69009f29c34296d5fa1888b15b2843385717812a5b57cab14eac0889a1fdf3",
+        "partition": "test",
+        "source_sha256": "735732c2a02efc23b0f36a2be6ffe0cca141915d37ff32d581af159583d68db2"
+      },
+      "maximum_input_tokens": 536,
+      "official_test_accessed": true,
+      "sparse_path": "data/comparative_evaluation/rag_indexes/hybrid_index_l4_v1/test_bm25.json.gz",
+      "sparse_sha256": "b4ab66cbd25482a284f4aac6d8c65682a90e9e3493916310f19387749d174bdd"
+    }
+  },
+  "chunk_vector_alignment_verified": true,
+  "configuration_sha256": "ae69009f29c34296d5fa1888b15b2843385717812a5b57cab14eac0889a1fdf3",
+  "contract_local_indexing_verified": true,
+  "embedding_dimension": 1024,
+  "embedding_environment": {
+    "cuda": "13.0",
+    "gpu": "NVIDIA L4",
+    "tokenizers": "0.23.3",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  },
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "gold_annotations_used": false,
+  "official_test_accessed": true,
+  "original_bm25_algorithm_reused": true,
+  "original_embedding_algorithm_reused": true,
+  "partition": "test",
+  "retrieval_scope": "ASSOCIATED_CONTRACT_ONLY",
+  "test_driven_optimization": false,
+  "test_index_complete": true,
+  "total_chunks": 3374,
+  "total_contracts": 99,
+  "vector_normalization_verified": true,
+  "version": "1.0.0"
+}

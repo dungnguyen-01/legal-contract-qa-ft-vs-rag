@@ -1,0 +1,34 @@
+{
+  "batch_size": 16,
+  "bm25": {
+    "b": 0.75,
+    "idf": "POSITIVE_LOG1P",
+    "k1": 1.5,
+    "query_terms": "UNIQUE",
+    "statistics_scope": "CONTRACT_LOCAL",
+    "tokenization": "CASEFOLD_WORD_REGEX"
+  },
+  "checkpoint_size": 256,
+  "chunk_manifest_sha256": "242e435e7ad24dad26aa03cb2a43b4f15f1aad81e0dd1994ecd84bcb07ec87fb",
+  "embedding_compute_dtype": "float16",
+  "embedding_dimension": 1024,
+  "embedding_environment": {
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "tokenizers": "0.23.3",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  },
+  "embedding_max_tokens": 8192,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "normalization": "L2",
+  "official_test_accessed": false,
+  "pooling": "CLS",
+  "query_prefix": "",
+  "rag_config_sha256": "ba7539444df8a12c1674073c6b986f40cd7d8b1f978053715913d21093a390b4",
+  "retrieval_scope": "ASSOCIATED_CONTRACT_ONLY",
+  "similarity": "COSINE",
+  "vector_dtype": "float32",
+  "version": "1.0.0"
+}

@@ -1,0 +1,54 @@
+{
+  "artifacts": {
+    "train": {
+      "contracts": 320,
+      "dense_path": "data/advanced_rag/embeddings/bge_m3_v1/train_embeddings.npz",
+      "dense_sha256": "6a00f34ceeae5775ef9b0d8f458d8353cf94341a728d204dec279a0374148894",
+      "embedding_seconds": 293.2279599589997,
+      "embedding_shape": [
+        12864,
+        1024
+      ],
+      "identity": {
+        "chunks": 12864,
+        "config_sha256": "6e9d0eb371c6da242a0fbac217c20cc81a553bd18f343f5aaf1a10e70c383e38",
+        "partition": "train",
+        "source_sha256": "697bc7dea27c304965cf1dbd888a31451933614e934e21c40eee3c6872546895"
+      },
+      "maximum_input_tokens": 641,
+      "official_test_accessed": false,
+      "sparse_path": "data/advanced_rag/indexes/hybrid_index_v1/train_bm25.json.gz",
+      "sparse_sha256": "f0383d73fb4fec54a77f9cedd04a9a2940d50a568af21ba48647f127bd1fb50f"
+    },
+    "validation": {
+      "contracts": 80,
+      "dense_path": "data/advanced_rag/embeddings/bge_m3_v1/validation_embeddings.npz",
+      "dense_sha256": "e7d87fc1281798623d1738d17761c74154d3b7c013c3f00b5edadc29128fc220",
+      "embedding_seconds": 68.32685254599937,
+      "embedding_shape": [
+        2943,
+        1024
+      ],
+      "identity": {
+        "chunks": 2943,
+        "config_sha256": "6e9d0eb371c6da242a0fbac217c20cc81a553bd18f343f5aaf1a10e70c383e38",
+        "partition": "validation",
+        "source_sha256": "ba144b7ceec810ce87d7abd966cc78f40ad7a3a39dee02e4d335e5af07383409"
+      },
+      "maximum_input_tokens": 584,
+      "official_test_accessed": false,
+      "sparse_path": "data/advanced_rag/indexes/hybrid_index_v1/validation_bm25.json.gz",
+      "sparse_sha256": "06faa184a882ed6603cd1c5e1fc36f11cf7d593f1dc34b6cde457b4ae1086ea7"
+    }
+  },
+  "configuration_sha256": "6e9d0eb371c6da242a0fbac217c20cc81a553bd18f343f5aaf1a10e70c383e38",
+  "embedding_dimension": 1024,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "gold_annotations_used": false,
+  "official_test_accessed": false,
+  "retrieval_scope": "ASSOCIATED_CONTRACT_ONLY",
+  "total_chunks": 15807,
+  "total_contracts": 400,
+  "version": "1.0.0"
+}

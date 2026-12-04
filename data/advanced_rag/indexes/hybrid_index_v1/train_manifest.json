@@ -1,0 +1,20 @@
+{
+  "contracts": 320,
+  "dense_path": "data/advanced_rag/embeddings/bge_m3_v1/train_embeddings.npz",
+  "dense_sha256": "6a00f34ceeae5775ef9b0d8f458d8353cf94341a728d204dec279a0374148894",
+  "embedding_seconds": 293.2279599589997,
+  "embedding_shape": [
+    12864,
+    1024
+  ],
+  "identity": {
+    "chunks": 12864,
+    "config_sha256": "6e9d0eb371c6da242a0fbac217c20cc81a553bd18f343f5aaf1a10e70c383e38",
+    "partition": "train",
+    "source_sha256": "697bc7dea27c304965cf1dbd888a31451933614e934e21c40eee3c6872546895"
+  },
+  "maximum_input_tokens": 641,
+  "official_test_accessed": false,
+  "sparse_path": "data/advanced_rag/indexes/hybrid_index_v1/train_bm25.json.gz",
+  "sparse_sha256": "f0383d73fb4fec54a77f9cedd04a9a2940d50a568af21ba48647f127bd1fb50f"
+}

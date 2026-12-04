@@ -1,0 +1,74 @@
+{
+  "version": "1.0.0",
+  "identity": "adcea993d2d0cf377af33f51aaa58fc1b7416a1a110e5fd547f9033d4c216d9b",
+  "policy": {
+    "version": "1.0.0",
+    "project_config_sha256": "554122ace5e82f0f2e37f3401d96d595b307928543bb7fef36585b043d8ee8b1",
+    "context_plan_sha256": "900a6c6c5ca26941619aa73a47ee44fda9fe4ffa17324a4423e94b6d47005221",
+    "dataset_checksums": {
+      "train_contracts": "be7446eff074d852b6b1cfa7a45ded7eab41921ceecb35a4035e43f7163a7fa0",
+      "train_questions": "02c6b51f18ea6605e5e8a408f2c27c1ca202bfcd9cc044c7d57e23d07e15a000",
+      "validation_contracts": "884d82b3903624b98f677eaf398c909c8e59b2dc206f9a69d39664fe7fa9bcb1",
+      "validation_questions": "fe7e18492eba79bd31baa5331a7c6d86942f7be4c9ae384c9f097acf5e0409cd"
+    },
+    "target_format": "JSON_ANSWERS_ARRAY",
+    "offset_convention": "END_EXCLUSIVE",
+    "partial_span_policy": "EXCLUDE_WINDOW",
+    "ambiguous_evidence_policy": "EXCLUDE_WINDOW",
+    "duplicate_target_policy": "EXACT_TEXT_DEDUPLICATION",
+    "negative_sampling_applied": false,
+    "official_test_accessed": false
+  },
+  "statistics": [
+    {
+      "partition": "train",
+      "source_questions": 13120,
+      "covered_questions": 13120,
+      "source_windows": 28345,
+      "prepared_examples": 27790,
+      "positive_examples": 4734,
+      "negative_examples": 23056,
+      "excluded_windows": 555,
+      "unique_gold_spans": 8778,
+      "covered_gold_spans": 8540,
+      "uncovered_gold_spans": 238,
+      "gold_span_coverage": 0.9728867623604466
+    },
+    {
+      "partition": "validation",
+      "source_questions": 3280,
+      "covered_questions": 3280,
+      "source_windows": 6560,
+      "prepared_examples": 6447,
+      "positive_examples": 1255,
+      "negative_examples": 5192,
+      "excluded_windows": 113,
+      "unique_gold_spans": 2211,
+      "covered_gold_spans": 2157,
+      "uncovered_gold_spans": 54,
+      "gold_span_coverage": 0.9755766621438263
+    }
+  ],
+  "artifacts": {
+    "train_examples.parquet": {
+      "rows": 27790,
+      "sha256": "126bfe5610118a22051896be6c03fa606c07aea1838ecca69757ad9331db9f37",
+      "size_bytes": 1814972
+    },
+    "validation_examples.parquet": {
+      "rows": 6447,
+      "sha256": "e77cab09a5eb13183c5a49fee5d29168c44c69b43639eff7436a6314412b619c",
+      "size_bytes": 461860
+    },
+    "excluded_windows.parquet": {
+      "rows": 668,
+      "sha256": "00c0dcf683853b1ec58d54f5aca42a9758d564c96ece120b844c5c24b5dc8921",
+      "size_bytes": 31716
+    },
+    "uncovered_gold_spans.parquet": {
+      "rows": 292,
+      "sha256": "ae43b94d15343b7645a7e4072d6fa621857f9fea81dd7dc95e798fbe78c3effe",
+      "size_bytes": 7406
+    }
+  }
+}

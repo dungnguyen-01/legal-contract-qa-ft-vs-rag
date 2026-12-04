@@ -1,0 +1,46 @@
+{
+  "policy": {
+    "version": "1.0.0",
+    "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "random_seed": 42,
+    "train_pool_size": 2000,
+    "validation_sample_size": 300,
+    "sampling_strategy": "BALANCED_FOUR_GROUPS",
+    "max_input_tokens": 7648,
+    "max_output_tokens": 512,
+    "max_sequence_length": 8160,
+    "loss_strategy": "COMPLETION_ONLY",
+    "truncation": false,
+    "preparation_manifest_sha256": "bcabed121a6790f3d6336b27b33bc3ef0a5a8b981c795154e7397cc925e0182f",
+    "prompt_protocol_sha256": "c49f26c4ae78ced31beddbd288b4d456f8e9154d5e6a24354d7ffca462c42741",
+    "official_test_accessed": false
+  },
+  "screening_statistics": [
+    {
+      "partition": "train",
+      "candidate_examples": 27790,
+      "over_output_budget": 108,
+      "special_token_targets": 0,
+      "eligible_examples": 27682,
+      "excluded_examples": 108
+    },
+    {
+      "partition": "validation",
+      "candidate_examples": 6447,
+      "over_output_budget": 29,
+      "special_token_targets": 0,
+      "eligible_examples": 6418,
+      "excluded_examples": 29
+    }
+  ],
+  "training_examples": 2000,
+  "validation_examples": 300,
+  "artifacts": {
+    "train.parquet": "6a131612deae1d6cd91e41ea4d224ed0513c7c9a8071b705dfa20878c041aeff",
+    "validation.parquet": "1fa4ae37929c89b5cf52e1439fb5b12c501747d4813f7cff3de12da738a9c85e",
+    "tokenizer/chat_template.jinja": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "tokenizer/tokenizer_config.json": "e7979df876a7bccca3d4300c252ba4a13657c7ac23e62a98498c8b56dfac39ab",
+    "tokenizer/tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+  }
+}

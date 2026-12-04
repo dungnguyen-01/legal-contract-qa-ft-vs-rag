@@ -1,0 +1,19 @@
+{
+  "chunk_overlap": 96,
+  "chunk_size": 384,
+  "chunk_stride": 288,
+  "gold_annotations_used": false,
+  "original_chunking_config_sha256": "1693880cfcc8d7eb1c20b37834e8bdb117fa3fe1577a9e0355c6f6e9a4221337",
+  "partition": "test",
+  "preserve_character_offsets": true,
+  "preserve_original_text": true,
+  "retrieval_scope": "ASSOCIATED_CONTRACT_ONLY",
+  "sampling_manifest_sha256": "68e4f5f99543242563be44fc44c47ad21e8f214b82c0c7cf65f5d94b9df4ce06",
+  "source_recovery_sha256": "70e4d73c5de046677b7f86d52e6bb7a53278bfa542267bf0cf37a4827b979f03",
+  "strategy": "TOKEN_BASED_OVERLAPPING",
+  "test_contracts_sha256": "b6867c797b542c0443c53e97985be169540621380386a2a11411bb053f5b091a",
+  "test_driven_optimization": false,
+  "tokenizer_path": "data/instruction_fine_tuning/tokenized/balanced_sft_v1/tokenizer/tokenizer.json",
+  "tokenizer_sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+  "version": "1.0.0"
+}

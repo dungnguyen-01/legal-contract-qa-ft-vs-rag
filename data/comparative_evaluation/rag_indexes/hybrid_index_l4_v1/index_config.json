@@ -1,0 +1,50 @@
+{
+  "batch_size": 16,
+  "bm25": {
+    "b": 0.75,
+    "idf": "POSITIVE_LOG1P",
+    "k1": 1.5,
+    "query_terms": "UNIQUE",
+    "statistics_scope": "CONTRACT_LOCAL",
+    "tokenization": "CASEFOLD_WORD_REGEX"
+  },
+  "checkpoint_size": 256,
+  "chunk_manifest_sha256": "0bb7ecabadd27e25bb970efe7b3cab7fb643064edd81b76eb8ea6e19d5646d1d",
+  "embedding_compute_dtype": "float16",
+  "embedding_dimension": 1024,
+  "embedding_environment": {
+    "cuda": "13.0",
+    "gpu": "NVIDIA L4",
+    "tokenizers": "0.23.3",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  },
+  "embedding_max_tokens": 8192,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "formal_config_sha256": "0625e36ab82c1accee507e4f83dfdb68f4f41428a2b4fdf57d259ad41d4c918d",
+  "gold_annotations_used": false,
+  "normalization": "L2",
+  "official_test_accessed": true,
+  "original_function_hashes": {
+    "build_bm25_index": "984c92eaa5a296cc74854ef8f46ebb003d0e5ec14f7190bff7f1f12e1b102e41",
+    "current_environment": "4e192909da85f6c34997be85753f97645753f95ecb35e0f0bfde88ed4b2ed81b",
+    "encode_embeddings": "1c862e3e662be20eff86daa6e67c4b862fbb28ec19ef0d3f448a9d07501cb8aa",
+    "ensure_embedding_model": "6ee8fbf9218b88c5d01226c22785866daf10d252eb25c59b2307422af3308d0e",
+    "save_json": "7964eb53650465c170d81bee68fc1c00653f895204dc0b4c7f70b1f5302f22f3",
+    "save_npz": "0a47d598b5caae2b511599568a9c51abbbdda8f3476e7731a90b5def9bb4ae53",
+    "sparse_tokenize": "dd22d6b271a43d7283460c017cba6752ab73dcdc3e6b473204ac8778c8376ee8"
+  },
+  "original_index_config_sha256": "6e9d0eb371c6da242a0fbac217c20cc81a553bd18f343f5aaf1a10e70c383e38",
+  "partition": "test",
+  "pooling": "CLS",
+  "query_prefix": "",
+  "rag_config_sha256": "ba7539444df8a12c1674073c6b986f40cd7d8b1f978053715913d21093a390b4",
+  "retrieval_scope": "ASSOCIATED_CONTRACT_ONLY",
+  "sampling_manifest_sha256": "68e4f5f99543242563be44fc44c47ad21e8f214b82c0c7cf65f5d94b9df4ce06",
+  "similarity": "COSINE",
+  "source_recovery_sha256": "70e4d73c5de046677b7f86d52e6bb7a53278bfa542267bf0cf37a4827b979f03",
+  "test_driven_optimization": false,
+  "vector_dtype": "float32",
+  "version": "1.0.0"
+}
